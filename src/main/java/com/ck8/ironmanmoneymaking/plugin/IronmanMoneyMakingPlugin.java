@@ -66,7 +66,7 @@ import net.runelite.client.util.Text;
 @PluginDescriptor(
 	name = "Ironman Money Making Helper",
 	internalName = "ironman-money-making-helper",
-	description = "Intelligent, offline-first Ironman money making assistant by CK8 with real GP calculations, Revenants, Wilderness, Sailing, Bank-to-GP, Smart Alchemy, NPC Shops, Goal Planner, and Live Tracker.",
+	description = "An interactive OSRS Ironman money making helper from start to endgame.",
 	tags = {"ironman", "money", "gp", "alchemy", "revenants", "wilderness", "sailing", "shops", "bank", "tracker", "ck8"}
 )
 public class IronmanMoneyMakingPlugin extends Plugin
