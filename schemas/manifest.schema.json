@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ezequielmdev/ironman-money-making-helper/schemas/manifest.schema.json",
+  "title": "Catalog Manifest",
+  "type": "object",
+  "required": ["catalogVersion", "schemaVersion", "generatedAtUtc", "primaryWikiRevisionId", "totalMethods", "fileSha256"],
+  "properties": {
+    "catalogVersion": { "type": "string" },
+    "schemaVersion": { "type": "string" },
+    "generatedAtUtc": { "type": "string" },
+    "primaryWikiRevisionId": { "type": "integer", "minimum": 1 },
+    "totalMethods": { "type": "integer", "minimum": 1 },
+    "fileSha256": {
+      "type": "object",
+      "additionalProperties": { "type": "string", "pattern": "^[a-f0-9]{64}$" }
+    }
+  }
+}

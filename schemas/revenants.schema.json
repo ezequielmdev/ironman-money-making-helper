@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ezequielmdev/ironman-money-making-helper/schemas/revenants.schema.json",
+  "title": "Revenants & Ancient Artefacts Catalog",
+  "type": "object",
+  "required": ["entryFeeGp", "revenants", "ancientArtefacts"],
+  "properties": {
+    "entryFeeGp": { "type": "integer", "minimum": 0 },
+    "revenants": {
+      "type": "array",
+      "minItems": 11,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "npcId", "combatLevel", "hitpoints"]
+      }
+    },
+    "ancientArtefacts": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "type": "object",
+        "required": ["itemId", "name", "emblemTraderGp", "highAlchGp", "alwaysLostOnDeath"]
+      }
+    }
+  }
+}

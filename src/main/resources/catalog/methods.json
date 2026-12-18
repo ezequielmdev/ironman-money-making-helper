@@ -1,0 +1,4394 @@
+[
+  {
+    "categories": [
+      "EARLY_GAME",
+      "ONE_TIME"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 995,
+    "location": "Barbarian Village",
+    "teleports": [
+      "Skull sceptre",
+      "Chronicle + walk"
+    ],
+    "requiredSkills": {},
+    "recommendedSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "LOW",
+    "risk": "LOW",
+    "wilderness": false,
+    "oneTime": true,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 8,
+    "gpPerExecution": 10000,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 0,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 0,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 0,
+    "typicalGpPerHour": 0,
+    "maxGpPerHour": 0,
+    "immediateGpPerHour": 0,
+    "sustainableGpPerHour": 0,
+    "sustainability": "ONE_TIME",
+    "alchableItems": [],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [],
+    "xpPerHour": {},
+    "limitations": [
+      "Coins can only be claimed once per account",
+      "Dangerous monsters on floors 3-4 for level 3 Hardcore Ironmen"
+    ],
+    "preparationSteps": [
+      "Bring 10-15 cheap food (cakes or trout)",
+      "Enable two-factor authentication (required for final chest)"
+    ],
+    "executionSteps": [
+      "Descend through Vault of War, Catacomb of Famine, Pit of Pestilence, and Sepulchre of Death",
+      "Loot the reward chest on each floor for 10,000 total coins"
+    ],
+    "tips": [
+      "Eclipse Red wines in Varlamore are safer and repeatable for fresh accounts."
+    ],
+    "alternatives": [],
+    "id": "stronghold_of_security",
+    "name": "Stronghold of Security",
+    "primaryCategory": "ONE_TIME",
+    "description": "One-time starter reward of 10,000 coins plus Fancy/Fighting boots by running through the four dungeon floors.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "EARLY_GAME",
+      "SHOPS"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 29415,
+    "location": "Hunter Guild & Aldarin (Varlamore)",
+    "teleports": [
+      "Quetzal transport",
+      "Antonia boat from Sunset Coast (20 GP)"
+    ],
+    "requiredSkills": {},
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Children of the Sun"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 20,
+    "intensity": "MEDIUM",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 0,
+    "npcShopGpPerHour": 210000,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 0,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 160000,
+    "typicalGpPerHour": 210000,
+    "maxGpPerHour": 225000,
+    "immediateGpPerHour": 210000,
+    "sustainableGpPerHour": 210000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [],
+    "shopSellableItems": [
+      "Eclipse red (700 GP fixed at Moonrise Wines)"
+    ],
+    "nonMonetaryResources": [],
+    "xpPerHour": {},
+    "limitations": [
+      "Requires manual world hopping at the Hunter Guild spawn",
+      "Zero XP gained"
+    ],
+    "preparationSteps": [
+      "Complete Children of the Sun (~10 min, no requirements)",
+      "Travel to Varlamore via Regulus Cento east of Varrock",
+      "Keep 20 GP for Antonia's boat to Aldarin"
+    ],
+    "executionSteps": [
+      "Climb to 1st floor of Hunter Guild south building",
+      "Pick up Eclipse red, hop worlds manually until full inventory, bank at west bank chest",
+      "Withdraw wines noted, travel via Sunset Coast to Aldarin, sell all to Antonius at Moonrise Wines (fixed 700 GP)"
+    ],
+    "tips": [
+      "Best fresh-account Ironman money maker in 2026: completely safe for HCIM and zero skill requirements."
+    ],
+    "alternatives": [],
+    "id": "eclipse_red_wines",
+    "name": "Gathering Eclipse Red Wines (Varlamore)",
+    "primaryCategory": "EARLY_GAME",
+    "description": "Collect Eclipse red wine spawns at the Hunter Guild in Varlamore and sell noted stacks to Antonius at Moonrise Wines in Aldarin for a fixed 700 GP each.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "EARLY_GAME",
+      "HIGH_ALCHEMY",
+      "SHOPS"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 1641,
+    "location": "Varrock West Bank Basement",
+    "teleports": [
+      "Varrock Teleport",
+      "Chronicle"
+    ],
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Magic": 55
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [
+      "Crack the Clue III Step 1 (Robes of Ruin vault access)"
+    ],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "MEDIUM",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 360000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 50000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 250000,
+    "typicalGpPerHour": 310000,
+    "maxGpPerHour": 400000,
+    "immediateGpPerHour": 310000,
+    "sustainableGpPerHour": 310000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Ruby ring (HA 1,215 GP)"
+    ],
+    "shopSellableItems": [
+      "Ruby ring (Grum's Gold Exchange)"
+    ],
+    "nonMonetaryResources": [],
+    "xpPerHour": {
+      "Magic": 22000
+    },
+    "limitations": [
+      "240-second respawn timer makes competition sensitive",
+      "Requires 28-item scavenger hunt setup"
+    ],
+    "preparationSteps": [
+      "Unlock Varrock West Bank basement via Crack the Clue III step 1",
+      "Bring Fire staff + Nature runes if 55 Magic"
+    ],
+    "executionSteps": [
+      "Enter Varrock West Bank vault",
+      "Pick up Ruby ring and manually hop worlds",
+      "High Alch rings (or bank & sell to Grum in Port Sarim before 55 Magic)"
+    ],
+    "tips": [
+      "Combining High Alch while hopping yields ~310k-400k GP/hr net of nature runes."
+    ],
+    "alternatives": [],
+    "id": "collecting_ruby_rings",
+    "name": "Collecting Ruby Rings (Varrock Vault)",
+    "primaryCategory": "EARLY_GAME",
+    "description": "Collect the Ruby ring spawn inside the Varrock West Bank basement vault (Crack the Clue III step 1) and High Alch or sell to Grum.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "EARLY_GAME",
+      "SKILLING"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 995,
+    "location": "Kharidian Desert (South of Pollnivneach)",
+    "teleports": [
+      "Pharaoh's sceptre",
+      "Magic carpet to Pollnivneach"
+    ],
+    "requiredSkills": {
+      "Agility": 30
+    },
+    "recommendedSkills": {
+      "Agility": 70
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "MEDIUM",
+    "risk": "LOW",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 170000,
+    "highAlchGpPerHour": 0,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 5000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 100000,
+    "typicalGpPerHour": 165000,
+    "maxGpPerHour": 200000,
+    "immediateGpPerHour": 165000,
+    "sustainableGpPerHour": 165000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [],
+    "xpPerHour": {
+      "Agility": 38000
+    },
+    "limitations": [
+      "High fail rate below 50 Agility; desert heat requires waterskins or humidify"
+    ],
+    "preparationSteps": [
+      "Bring 4-6 waterskins(4), graceful/lightweight gear, and cheap food",
+      "Optionally bring noted alchables to cast High Alch while running"
+    ],
+    "executionSteps": [
+      "Climb the pyramid obstacles to the summit",
+      "Loot the Pyramid Top and slide down",
+      "Trade Pyramid Tops to Simon Templeton at the base for 10,000 coins each"
+    ],
+    "tips": [
+      "Zero banking required \u2014 one of the best early-game methods for Ultimate Ironmen."
+    ],
+    "alternatives": [],
+    "id": "agility_pyramid",
+    "name": "Agility Pyramid",
+    "primaryCategory": "EARLY_GAME",
+    "description": "Complete laps of the Kharidian Desert Agility Pyramid and sell Pyramid Tops to Simon Templeton for 10,000 raw GP each.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "EARLY_GAME",
+      "THIEVING",
+      "LOW_INTENSITY",
+      "SKILLING"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 995,
+    "location": "Civitas illa Fortis Bazaar (Varlamore)",
+    "teleports": [
+      "Civitas illa Fortis teleport",
+      "Quetzal transport"
+    ],
+    "requiredSkills": {
+      "Thieving": 50
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Children of the Sun"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "LOW",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 190000,
+    "highAlchGpPerHour": 0,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 0,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 100000,
+    "typicalGpPerHour": 190000,
+    "maxGpPerHour": 220000,
+    "immediateGpPerHour": 190000,
+    "sustainableGpPerHour": 190000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "House keys (Varlamore house burglary)",
+      "Easy clue scrolls"
+    ],
+    "xpPerHour": {
+      "Thieving": 65000
+    },
+    "limitations": [
+      "Half GP without full Rogue equipment"
+    ],
+    "preparationSteps": [
+      "Equip full Rogue equipment to double coin pouches",
+      "Optionally bring Dodgy necklaces"
+    ],
+    "executionSteps": [
+      "Wait in Civitas illa Fortis bazaar for a street urchin distraction",
+      "Click once to pickpocket distracted citizen continuously",
+      "Open coin pouches periodically"
+    ],
+    "tips": [
+      "Extremely relaxed, safe for HCIM, and UIM-friendly."
+    ],
+    "alternatives": [],
+    "id": "wealthy_citizens_varlamore",
+    "name": "Wealthy Citizens (Varlamore)",
+    "primaryCategory": "EARLY_GAME",
+    "description": "Pickpocket distracted Wealthy Citizens in Civitas illa Fortis during street urchin events for semi-AFK raw GP and house keys.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "EARLY_GAME",
+      "THIEVING",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 1641,
+    "location": "H.A.M. Hideout Store Rooms",
+    "teleports": [
+      "Lumbridge Teleport"
+    ],
+    "requiredSkills": {
+      "Thieving": 20
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Death to the Dorgeshuun"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "MEDIUM",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 72000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 5000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 50000,
+    "typicalGpPerHour": 67000,
+    "maxGpPerHour": 85000,
+    "immediateGpPerHour": 67000,
+    "sustainableGpPerHour": 67000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Diamond/Ruby/Emerald/Sapphire jewellery"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Games necklaces",
+      "Rings of dueling"
+    ],
+    "xpPerHour": {
+      "Thieving": 22000
+    },
+    "limitations": [
+      "Requires banking or High Alchemy to convert jewellery cleanly"
+    ],
+    "preparationSteps": [
+      "Progress Death to the Dorgeshuun to unlock store rooms",
+      "Wear Rogue equipment"
+    ],
+    "executionSteps": [
+      "Pickpocket guards for keys",
+      "Open matching chests",
+      "Keep Emerald rings & Sapphire necklaces; High Alch or sell surplus jewellery"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "ham_store_rooms",
+    "name": "H.A.M. Store Rooms",
+    "primaryCategory": "EARLY_GAME",
+    "description": "Pickpocket H.A.M. guards for store room keys and loot chests for early jewellery to alch, sell, or keep for teleports.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "EARLY_GAME",
+      "MID_GAME",
+      "SKILLING",
+      "SHOPS"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 2361,
+    "location": "Giants' Foundry (Al Kharid Plateau)",
+    "teleports": [
+      "Giants' Foundry Minigame Teleport",
+      "Ring of dueling"
+    ],
+    "requiredSkills": {
+      "Smithing": 30
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Sleeping Giants"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 50000,
+    "intensity": "MEDIUM",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 152000,
+    "highAlchGpPerHour": 0,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 60000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 80000,
+    "typicalGpPerHour": 92000,
+    "maxGpPerHour": 150000,
+    "immediateGpPerHour": 92000,
+    "sustainableGpPerHour": 92000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Foundry reputation (Double ammo mould, Colossal blade)"
+    ],
+    "xpPerHour": {
+      "Smithing": 85000
+    },
+    "limitations": [
+      "Higher shop-bought alloys (Mithril+) lose money unless bars/weapons are sourced from PvM"
+    ],
+    "preparationSteps": [
+      "Complete Sleeping Giants",
+      "Purchase 14:14 Iron + Steel bar equivalents from Al Kharid platelegs/skirts"
+    ],
+    "executionSteps": [
+      "Fill crucible with 14 Iron + 14 Steel bar equivalents",
+      "Complete heat/polish/grind stages",
+      "Hand finished sword to Kovac for raw GP"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "giants_foundry_early",
+    "name": "Giants' Foundry (Iron + Steel Alloys)",
+    "primaryCategory": "EARLY_GAME",
+    "description": "Buy Iron and Steel platelegs/warhammers from NPC shops and forge Giant Swords at Giants' Foundry for profit and high Smithing XP.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "EARLY_GAME",
+      "SKILLING",
+      "SHOPS"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 1621,
+    "location": "Al Kharid / Falador / Ardougne Gem Shops",
+    "teleports": [
+      "Ring of dueling",
+      "Falador Teleport"
+    ],
+    "requiredSkills": {
+      "Crafting": 20
+    },
+    "recommendedSkills": {
+      "Crafting": 27
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 10000,
+    "intensity": "MEDIUM",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 0,
+    "npcShopGpPerHour": 140000,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 50000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 60000,
+    "typicalGpPerHour": 90000,
+    "maxGpPerHour": 110000,
+    "immediateGpPerHour": 90000,
+    "sustainableGpPerHour": 90000,
+    "sustainability": "LIMITED_BY_SHOP_STOCK",
+    "alchableItems": [],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [],
+    "xpPerHour": {
+      "Crafting": 35000
+    },
+    "limitations": [
+      "Slow gem restock limits sustainability"
+    ],
+    "preparationSteps": [
+      "Bring a chisel and 10k+ starting coins"
+    ],
+    "executionSteps": [
+      "Buy uncut gems",
+      "Cut with chisel",
+      "Sell cut gems back"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "cutting_gems_shop",
+    "name": "Cutting Gems at Gem Shops",
+    "primaryCategory": "EARLY_GAME",
+    "description": "Buy uncut sapphires and emeralds from gem shops, cut them, and resell them for early GP and Crafting XP.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "EARLY_GAME",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 892,
+    "location": "Ferox Enclave (LMS)",
+    "teleports": [
+      "Ring of dueling (Ferox Enclave)"
+    ],
+    "requiredSkills": {
+      "Magic": 55
+    },
+    "recommendedSkills": {
+      "Runecraft": 44
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "HIGH",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 180000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 36000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 90000,
+    "typicalGpPerHour": 144000,
+    "maxGpPerHour": 210000,
+    "immediateGpPerHour": 144000,
+    "sustainableGpPerHour": 144000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Rune arrow (HA 240 GP)"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [],
+    "xpPerHour": {
+      "Magic": 39000
+    },
+    "limitations": [
+      "Buying nature runes cuts net profit to ~40 GP/arrow; crafting nature runes raises profit dramatically"
+    ],
+    "preparationSteps": [
+      "Bring Fire staff + Nature runes"
+    ],
+    "executionSteps": [
+      "Play Competitive LMS",
+      "Buy Rune arrows from Justine",
+      "High Alch while running Agility"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "lms_rune_arrows",
+    "name": "LMS Rune Arrows (High Alchemy)",
+    "primaryCategory": "EARLY_GAME",
+    "description": "Earn Last Man Standing points with zero death risk, purchase stacks of 300 Rune arrows (3 pts), and High Alch them during zero-time activities.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "THIEVING",
+      "SKILLING"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 995,
+    "location": "Pollnivneach",
+    "teleports": [
+      "Pollnivneach POH teleport",
+      "Magic carpet"
+    ],
+    "requiredSkills": {
+      "Thieving": 45
+    },
+    "recommendedSkills": {
+      "Thieving": 65
+    },
+    "requiredQuests": [
+      "The Feud"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "VERY_HIGH",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 175000,
+    "highAlchGpPerHour": 0,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 3000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 127000,
+    "typicalGpPerHour": 175000,
+    "maxGpPerHour": 220000,
+    "immediateGpPerHour": 175000,
+    "sustainableGpPerHour": 175000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [],
+    "xpPerHour": {
+      "Thieving": 180000
+    },
+    "limitations": [
+      "Click-intensive; requires Rogue equipment for full GP rates"
+    ],
+    "preparationSteps": [
+      "Complete The Feud",
+      "Equip Maple/Willow blackjack and full Rogue equipment"
+    ],
+    "executionSteps": [
+      "Lure Menaphite Thug into house",
+      "Knock-Out -> Pickpocket twice -> repeat"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "blackjacking_thieving",
+    "name": "Blackjacking (Menaphite Thugs)",
+    "primaryCategory": "MID_GAME",
+    "description": "Knock out and double-pickpocket Menaphite Thugs in Pollnivneach for fast Thieving XP and steady raw GP.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "THIEVING",
+      "LOW_INTENSITY",
+      "SKILLING"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 995,
+    "location": "East Ardougne Market / Bank",
+    "teleports": [
+      "Ardougne Teleport",
+      "Ardougne Cloak"
+    ],
+    "requiredSkills": {
+      "Thieving": 55
+    },
+    "recommendedSkills": {
+      "Thieving": 95
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [
+      "ardougne_medium"
+    ],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "LOW",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 270000,
+    "highAlchGpPerHour": 0,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 0,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 150000,
+    "typicalGpPerHour": 270000,
+    "maxGpPerHour": 280000,
+    "immediateGpPerHour": 270000,
+    "sustainableGpPerHour": 270000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [],
+    "xpPerHour": {
+      "Thieving": 220000
+    },
+    "limitations": [
+      "100% no-fail requires 95 Thieving + Medium Ardougne Diary"
+    ],
+    "preparationSteps": [
+      "Equip full Rogue equipment, Ardougne cloak 2+, and Dodgy necklaces if under 95 Thieving"
+    ],
+    "executionSteps": [
+      "Pickpocket trapped Knight of Ardougne",
+      "Open coin pouches before hitting pouch cap"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "ardougne_knights",
+    "name": "Ardougne Knights",
+    "primaryCategory": "MID_GAME",
+    "description": "Pickpocket Knights of Ardougne in Ardougne Market with Rogue equipment and Ardougne Medium Diary for consistent raw GP.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "SKILLING",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 1397,
+    "location": "Edgeville Dungeon Air Obelisk & Bank",
+    "teleports": [
+      "Amulet of glory (Edgeville)",
+      "Paddewwa Teleport"
+    ],
+    "requiredSkills": {
+      "Crafting": 66,
+      "Magic": 66
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Desert Treasure I",
+      "Lunar Diplomacy"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 500000,
+    "intensity": "MEDIUM",
+    "risk": "LOW",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 1860000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 932000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 750000,
+    "typicalGpPerHour": 928000,
+    "maxGpPerHour": 2057000,
+    "immediateGpPerHour": 2057000,
+    "sustainableGpPerHour": 928000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Air battlestaff (HA 9,300 GP)",
+      "Earth battlestaff (HA 9,300 GP)"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [],
+    "xpPerHour": {
+      "Crafting": 96000,
+      "Magic": 60000
+    },
+    "limitations": [
+      "Air Obelisk is in Level 7 Wilderness \u2014 use Earth Obelisk for safe HCIM charging"
+    ],
+    "preparationSteps": [
+      "Blow molten glass into unpowered orbs",
+      "Gather Cosmic runes and Battlestaves"
+    ],
+    "executionSteps": [
+      "Charge orbs at Air or Earth Obelisk",
+      "Attach orbs to Battlestaves",
+      "High Alch finished staves (9,300 GP each)"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "elemental_battlestaves",
+    "name": "Elemental Battlestaves (Air Orbs + High Alch)",
+    "primaryCategory": "MID_GAME",
+    "description": "Charge unpowered orbs into Air/Earth orbs, attach to Battlestaves (from PvM drops or Magic Guild shop), and High Alch for 9,300 GP each.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "SKILLING",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 1163,
+    "location": "Darkmeyer (Hallowed Sepulchre)",
+    "teleports": [
+      "Drakan's medallion"
+    ],
+    "requiredSkills": {
+      "Agility": 72
+    },
+    "recommendedSkills": {
+      "Agility": 77
+    },
+    "requiredQuests": [
+      "Sins of the Father"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "HIGH",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 30000,
+    "highAlchGpPerHour": 165000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 14000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 94000,
+    "typicalGpPerHour": 181000,
+    "maxGpPerHour": 240000,
+    "immediateGpPerHour": 181000,
+    "sustainableGpPerHour": 181000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Rune armour",
+      "Adamant bolts"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Prayer potions",
+      "Soul/Blood/Death runes",
+      "Hallowed marks"
+    ],
+    "xpPerHour": {
+      "Agility": 72900,
+      "Thieving": 2500
+    },
+    "limitations": [
+      "Floor 5 (92 Agility) dramatically increases profit to ~990k/hr"
+    ],
+    "preparationSteps": [
+      "Complete Sins of the Father",
+      "Bring lockpick, planks/nails, and vampyre dust"
+    ],
+    "executionSteps": [
+      "Navigate Floors 1-4",
+      "Loot Floor 3-4 coffins",
+      "Alch rune/adamant drops and bank supplies"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "hallowed_sepulchre_f3_4",
+    "name": "Hallowed Sepulchre (Floors 3-4)",
+    "primaryCategory": "MID_GAME",
+    "description": "Loot Sepulchre coffins on Floors 3-4 for steady alchables, prayer supplies, runes, and Hallowed marks while training Agility.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "LATE_GAME",
+      "SKILLING",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 1127,
+    "location": "Darkmeyer (Hallowed Sepulchre)",
+    "teleports": [
+      "Drakan's medallion"
+    ],
+    "requiredSkills": {
+      "Agility": 92
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Sins of the Father"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "VERY_HIGH",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 150000,
+    "highAlchGpPerHour": 860000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 20000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 750000,
+    "typicalGpPerHour": 990000,
+    "maxGpPerHour": 1150000,
+    "immediateGpPerHour": 990000,
+    "sustainableGpPerHour": 990000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Rune platebody",
+      "Rune platelegs",
+      "Rune 2h sword"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "~40 Prayer potions/hr",
+      "230 Hallowed marks/hr"
+    ],
+    "xpPerHour": {
+      "Agility": 88200,
+      "Thieving": 7200
+    },
+    "limitations": [],
+    "preparationSteps": [
+      "Unlock Hallowed ring and grapple",
+      "Bring Strange old lockpick"
+    ],
+    "executionSteps": [
+      "Clear Floors 1-5 within timer",
+      "Loot Floor 4-5 coffins and Grand Hallowed Coffin"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "hallowed_sepulchre_f5",
+    "name": "Hallowed Sepulchre (Floor 5)",
+    "primaryCategory": "LATE_GAME",
+    "description": "Loot Floors 4-5 Grand Hallowed Coffin for ~990k GP/hr in alchables, high-level runes, prayer potions, and Ring of Endurance.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "PVM",
+      "SLAYER",
+      "HIGH_ALCHEMY",
+      "LOW_INTENSITY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 1163,
+    "location": "Slayer Tower Basement / Top Floor",
+    "teleports": [
+      "Slayer ring",
+      "Morytania legs"
+    ],
+    "requiredSkills": {
+      "Slayer": 75
+    },
+    "recommendedSkills": {
+      "Strength": 75,
+      "Attack": 75
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "LOW",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 120000,
+    "highAlchGpPerHour": 410000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 30000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 380000,
+    "typicalGpPerHour": 500000,
+    "maxGpPerHour": 650000,
+    "immediateGpPerHour": 500000,
+    "sustainableGpPerHour": 500000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Rune full helm",
+      "Rune 2h sword",
+      "Rune battleaxe",
+      "Rune platelegs"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Gold ore",
+      "Mithril bars",
+      "Steel bars"
+    ],
+    "xpPerHour": {
+      "Strength": 65000,
+      "Slayer": 24000
+    },
+    "limitations": [],
+    "preparationSteps": [
+      "Unlock Auto-Smash Gargoyles (or bring Rock hammer)",
+      "Bring Rune pouch with High Alch runes"
+    ],
+    "executionSteps": [
+      "Kill Gargoyles in Slayer Tower",
+      "High Alch rune/adamant drops on-site",
+      "Stack raw coins and noted bars"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "gargoyles_slayer",
+    "name": "Gargoyles (Slayer / Off-Task)",
+    "primaryCategory": "MID_GAME",
+    "description": "Relaxed mid-game Slayer staple dropping frequent coin piles, rune/adamant alchables, and gold/mithril bars.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "LATE_GAME",
+      "SKILLING",
+      "SHOPS",
+      "LOW_INTENSITY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 565,
+    "location": "Arceuus Dense Essence Mine -> Blood Altar",
+    "teleports": [
+      "Kharedst's memoirs",
+      "Fairy ring CIS"
+    ],
+    "requiredSkills": {
+      "Runecraft": 77,
+      "Agility": 73
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "The Feud",
+      "Rogue Trader"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "LOW",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 0,
+    "npcShopGpPerHour": 360000,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 0,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 300000,
+    "typicalGpPerHour": 360000,
+    "maxGpPerHour": 460000,
+    "immediateGpPerHour": 360000,
+    "sustainableGpPerHour": 360000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [],
+    "shopSellableItems": [
+      "Blood rune (200 GP fixed at Ali's Discount Wares)"
+    ],
+    "nonMonetaryResources": [],
+    "xpPerHour": {
+      "Runecraft": 35000,
+      "Mining": 6000
+    },
+    "limitations": [
+      "Consider reserving Blood runes if planning to use Scythe of Vitur / Sanguinesti staff"
+    ],
+    "preparationSteps": [
+      "Equip Raiments of the Eye",
+      "Unlock Ali's Rune Shop via Rogue Trader"
+    ],
+    "executionSteps": [
+      "Mine dense essence, venerate at Dark Altar, chisel, craft at Blood Altar",
+      "Sell surplus Blood runes to Ali Morrisane for 200 GP each"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "zeah_blood_runecrafting",
+    "name": "Zeah Blood Runecrafting (Sell to Ali)",
+    "primaryCategory": "MID_GAME",
+    "description": "Craft Blood runes at the Arceuus Blood Altar and sell surplus Blood runes to Ali Morrisane for a fixed 200 GP each (zero stock decay).",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "LATE_GAME",
+      "SKILLING",
+      "SHOPS"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 566,
+    "location": "Ourania Cave",
+    "teleports": [
+      "Ourania Teleport (Lunar)"
+    ],
+    "requiredSkills": {
+      "Magic": 71
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Lunar Diplomacy"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "MEDIUM",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 0,
+    "npcShopGpPerHour": 800000,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 20000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 510000,
+    "typicalGpPerHour": 780000,
+    "maxGpPerHour": 1470000,
+    "immediateGpPerHour": 1470000,
+    "sustainableGpPerHour": 780000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [],
+    "shopSellableItems": [
+      "Blood runes (200 GP)",
+      "Soul runes (150 GP)",
+      "Nature/Death/Law runes"
+    ],
+    "nonMonetaryResources": [],
+    "xpPerHour": {
+      "Runecraft": 90000
+    },
+    "limitations": [
+      "1.47M/hr assumes already-banked pure essence + Raiments of the Eye + Colossal pouch"
+    ],
+    "preparationSteps": [
+      "Equip Raiments of the Eye and Colossal pouch",
+      "Switch to Lunar spellbook"
+    ],
+    "executionSteps": [
+      "Run essence from Eniola to Ourania Altar",
+      "Teleport back to Ourania and repeat",
+      "Sell surplus runes to Ali Morrisane"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "zmi_ourania_runecrafting",
+    "name": "Ourania Altar (ZMI) Runecrafting",
+    "primaryCategory": "MID_GAME",
+    "description": "Craft mixed catalytic and elemental runes at the Ourania Altar using banked Pure Essence or Daeyalt Essence, selling surplus runes to Ali Morrisane.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "EARLY_GAME",
+      "SKILLING",
+      "SHOPS"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 561,
+    "location": "Temple of the Eye (Wizards' Tower)",
+    "teleports": [
+      "Minigame Teleport (GOTR)",
+      "Necklace of passage"
+    ],
+    "requiredSkills": {
+      "Runecraft": 27
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Temple of the Eye"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "MEDIUM",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 0,
+    "npcShopGpPerHour": 140000,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 0,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 180000,
+    "minGpPerHour": 80000,
+    "typicalGpPerHour": 140000,
+    "maxGpPerHour": 250000,
+    "immediateGpPerHour": 140000,
+    "sustainableGpPerHour": 140000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [],
+    "shopSellableItems": [
+      "Surplus Blood/Soul/Nature runes via Ali Morrisane"
+    ],
+    "nonMonetaryResources": [
+      "Raiments of the Eye",
+      "Abyssal needle",
+      "Nature/Law/Cosmic/Death runes"
+    ],
+    "xpPerHour": {
+      "Runecraft": 45000
+    },
+    "limitations": [],
+    "preparationSteps": [
+      "Complete Temple of the Eye",
+      "Bring best pickaxe, chisel, and essence pouches"
+    ],
+    "executionSteps": [
+      "Mine guardian fragments, craft essence, charge cells, close rifts",
+      "Pull Rewards Guardian for runes"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "guardians_of_the_rift",
+    "name": "Guardians of the Rift",
+    "primaryCategory": "MID_GAME",
+    "description": "Train Runecraft in the Temple of the Eye minigame to earn Raiments of the Eye, Colossal pouch, and large stocks of runes.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "SKILLING",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 1617,
+    "location": "Shilo Village Underground Mine",
+    "teleports": [
+      "Karamja gloves 3/4",
+      "Fairy ring CKR"
+    ],
+    "requiredSkills": {
+      "Mining": 40
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Shilo Village"
+    ],
+    "requiredDiaries": [
+      "karamja_medium"
+    ],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "HIGH",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 180000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 15000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 110000,
+    "typicalGpPerHour": 165000,
+    "maxGpPerHour": 240000,
+    "immediateGpPerHour": 165000,
+    "sustainableGpPerHour": 165000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Diamond amulets (u)",
+      "Ruby bracelets"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Opals/Jades/Red Topaz",
+      "23k+ banked Crafting XP/hr"
+    ],
+    "xpPerHour": {
+      "Mining": 110000
+    },
+    "limitations": [],
+    "preparationSteps": [
+      "Wear charged Amulet of glory",
+      "Bring Gem bag"
+    ],
+    "executionSteps": [
+      "Mine gem rocks in Shilo Village underground",
+      "Deposit at nearby box",
+      "Craft & alch surplus diamonds/rubies"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "three_tick_gem_mining",
+    "name": "Gem Mining (Shilo Village Underground)",
+    "primaryCategory": "MID_GAME",
+    "description": "Mine Shilo Village gem rocks with charged Amulet of Glory for fast Mining XP, banked Crafting XP, and alchable diamond/ruby jewellery.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "LATE_GAME",
+      "SKILLING",
+      "HIGH_ALCHEMY",
+      "LOW_INTENSITY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 21352,
+    "location": "Mining Guild Expansion (Falador)",
+    "teleports": [
+      "Skills necklace (Mining Guild)",
+      "Falador Teleport"
+    ],
+    "requiredSkills": {
+      "Mining": 92,
+      "Crafting": 87,
+      "Magic": 55
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "AFK",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 456000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 92000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 320000,
+    "typicalGpPerHour": 364000,
+    "maxGpPerHour": 750000,
+    "immediateGpPerHour": 364000,
+    "sustainableGpPerHour": 364000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Amethyst javelin tips (HA 912 GP each)"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [],
+    "xpPerHour": {
+      "Mining": 22000,
+      "Crafting": 6000,
+      "Magic": 26000
+    },
+    "limitations": [
+      "Requires 92 Mining & 87 Crafting; consider keeping some Amethyst for arrows/darts"
+    ],
+    "preparationSteps": [
+      "Equip best pickaxe, Expert mining gloves, Celestial ring, Varrock armour 4",
+      "Bring Chisel + High Alch runes"
+    ],
+    "executionSteps": [
+      "Mine Amethyst crystals",
+      "Chisel into Amethyst javelin tips",
+      "High Alch tips for 912 GP each"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "amethyst_javelin_tips",
+    "name": "Amethyst Mining -> Javelin Tips (High Alch)",
+    "primaryCategory": "LATE_GAME",
+    "description": "Mine Amethyst in the Mining Guild, chisel into Amethyst javelin tips (5 per amethyst), and High Alch for 912 GP each.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "LATE_GAME",
+      "SKILLING",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 451,
+    "location": "Lovakengj Blast Mine -> Blast Furnace",
+    "teleports": [
+      "Minecart network",
+      "Skills necklace"
+    ],
+    "requiredSkills": {
+      "Mining": 75,
+      "Smithing": 89,
+      "Magic": 55
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "HIGH",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 740000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 90000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 500000,
+    "typicalGpPerHour": 650000,
+    "maxGpPerHour": 750000,
+    "immediateGpPerHour": 650000,
+    "sustainableGpPerHour": 650000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Rune shortsword (HA 12,480 GP)",
+      "Adamant platebody"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [],
+    "xpPerHour": {
+      "Mining": 65000,
+      "Smithing": 25000
+    },
+    "limitations": [
+      "Consumes ~330 dynamite/hr (best sourced from CoX or Kourend Elite daily 80 dynamite)"
+    ],
+    "preparationSteps": [
+      "Gather Dynamite and Coal",
+      "Wear Graceful and bring Chisel + Tinderbox"
+    ],
+    "executionSteps": [
+      "Blast mine cavity rocks and collect ores",
+      "Smelt at Blast Furnace",
+      "Smith Rune shortswords and High Alch"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "blast_mine_runite_smithing",
+    "name": "Blast Mine + Runite Smithing & Alching",
+    "primaryCategory": "LATE_GAME",
+    "description": "Blast mine Runite/Adamantite ore at 75+ Mining using dynamite, smelt bars at Blast Furnace, smith Rune shortswords, and High Alch.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "SKILLING",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 449,
+    "location": "Blast Furnace + Anvil",
+    "teleports": [
+      "Blast Furnace Minigame Teleport"
+    ],
+    "requiredSkills": {
+      "Smithing": 70,
+      "Magic": 55
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 72000,
+    "intensity": "MEDIUM",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 1500000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 250000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 225000,
+    "typicalGpPerHour": 1250000,
+    "maxGpPerHour": 3150000,
+    "immediateGpPerHour": 3150000,
+    "sustainableGpPerHour": 225000,
+    "sustainability": "REQUIRES_BANKED_SUPPLIES",
+    "alchableItems": [
+      "Adamant shortsword (HA 1,248 GP)",
+      "Adamant platebody (HA 9,984 GP)"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [],
+    "xpPerHour": {
+      "Smithing": 80000,
+      "Magic": 65000
+    },
+    "limitations": [
+      "3.15M GP/hr only applies to already-banked ore; mining ore yourself yields ~225k GP/hr sustainable"
+    ],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "processing_adamantite_ore",
+    "name": "Processing Banked Adamantite Ore -> Alch",
+    "primaryCategory": "MID_GAME",
+    "description": "Smelt banked Adamantite ore at Blast Furnace, smith Adamant shortswords/platebodies, and High Alch. Separates immediate banked conversion from sustainable mining.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "LATE_GAME",
+      "SKILLING",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 1289,
+    "location": "Blast Furnace + Anvil",
+    "teleports": [
+      "Blast Furnace Minigame Teleport"
+    ],
+    "requiredSkills": {
+      "Smithing": 85,
+      "Magic": 55
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 100000,
+    "intensity": "MEDIUM",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 14976000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 300000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 875000,
+    "typicalGpPerHour": 3500000,
+    "maxGpPerHour": 15774000,
+    "immediateGpPerHour": 15774000,
+    "sustainableGpPerHour": 875000,
+    "sustainability": "REQUIRES_BANKED_SUPPLIES",
+    "alchableItems": [
+      "Rune shortsword (HA 12,480 GP)",
+      "Rune 2h sword (HA 38,400 GP)"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [],
+    "xpPerHour": {
+      "Smithing": 104000
+    },
+    "limitations": [
+      "15.77M GP/hr requires 1,200 pre-banked Runite ores",
+      "Sustainable mining + smithing rate is ~875k GP/hr",
+      "Reserve Runite for Blowpipe darts!"
+    ],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "processing_runite_ore",
+    "name": "Processing Banked Runite Ore -> Alch",
+    "primaryCategory": "LATE_GAME",
+    "description": "Smelt banked Runite ore at Blast Furnace, smith Rune shortswords/2h, and High Alch. Warning: reserve enough Runite bars for Toxic Blowpipe Rune darts.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "ENDGAME",
+      "SKILLING",
+      "SHOPS"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 561,
+    "location": "Nature Altar (Karamja)",
+    "teleports": [
+      "Achievement Diary Cape (Jarr)",
+      "Crafting Cape"
+    ],
+    "requiredSkills": {
+      "Runecraft": 91
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [
+      "Achievement Diary Cape",
+      "Colossal pouch",
+      "Raiments of the Eye"
+    ],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "HIGH",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 0,
+    "npcShopGpPerHour": 2376000,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 0,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 1800000,
+    "typicalGpPerHour": 2376000,
+    "maxGpPerHour": 2600000,
+    "immediateGpPerHour": 2376000,
+    "sustainableGpPerHour": 2376000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [],
+    "shopSellableItems": [
+      "Nature rune (90 GP fixed at Ali Morrisane)"
+    ],
+    "nonMonetaryResources": [],
+    "xpPerHour": {
+      "Runecraft": 65000
+    },
+    "limitations": [
+      "Rate excludes time spent selling stacks to Ali Morrisane",
+      "Requires Achievement Diary Cape"
+    ],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "double_nature_runes_diary_cape",
+    "name": "Double Nature Runes (Achievement Diary Cape)",
+    "primaryCategory": "ENDGAME",
+    "description": "Craft double Nature runes with Achievement Diary Cape + Raiments of the Eye + Colossal pouch and sell surplus Nature runes to Ali Morrisane (90 GP fixed).",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "WILDERNESS",
+      "SKILLING",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15351989,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 1127,
+    "location": "Deep Wilderness (Lv 50-56, Singles-Plus)",
+    "teleports": [
+      "Ice Plateau Teleport",
+      "Wilderness Obelisk (44)",
+      "Edgeville Lever + Knife"
+    ],
+    "requiredSkills": {
+      "Agility": 52
+    },
+    "recommendedSkills": {
+      "Agility": 70
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 150000,
+    "intensity": "MEDIUM",
+    "risk": "EXTREME_WILDERNESS",
+    "wilderness": true,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": false,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 2000000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 150000,
+    "replacementCostsPerHour": 150000,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 900000,
+    "typicalGpPerHour": 1700000,
+    "maxGpPerHour": 2100000,
+    "immediateGpPerHour": 1700000,
+    "sustainableGpPerHour": 1700000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Noted Rune & Adamant armour/weapons"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Blighted manta rays",
+      "Blighted super restores",
+      "Wilderness agility tickets (kept on death since Jun 2026)"
+    ],
+    "xpPerHour": {
+      "Agility": 47426
+    },
+    "limitations": [
+      "150k GP entry fee lost on death or leaving course",
+      "Must carry open Looting bag",
+      "Logging out deducts 10 laps from streak"
+    ],
+    "preparationSteps": [
+      "Bring 150,000 coins in inventory + open Looting bag",
+      "Wear budget defensive gear (black d'hide)"
+    ],
+    "executionSteps": [
+      "Pay 150k GP at dispenser",
+      "Complete full laps in order (break-even ~20 laps, max bracket 61+)",
+      "Bank via Obelisk 44 -> Ferox Enclave"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "wilderness_agility_course",
+    "name": "Wilderness Agility Course (Dispenser Loot)",
+    "primaryCategory": "WILDERNESS",
+    "description": "Pay the 150k GP dispenser fee with an open Looting bag and chain 61+ consecutive laps for massive noted alchables, blighted supplies, and Agility XP.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Wilderness_Agility_Course",
+    "wikiPageTitle": "Wilderness Agility Course"
+  },
+  {
+    "categories": [
+      "EARLY_GAME",
+      "MID_GAME",
+      "WILDERNESS",
+      "PVM",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 1333,
+    "location": "Wilderness Chaos Temple (Lv 11-14 Wildy)",
+    "teleports": [
+      "Burning amulet (Chaos Temple)",
+      "Ferox Enclave + walk"
+    ],
+    "requiredSkills": {
+      "Prayer": 37
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [
+      "wilderness_medium"
+    ],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "MEDIUM",
+    "risk": "EXTREME_WILDERNESS",
+    "wilderness": true,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": false,
+    "rawCoinsPerHour": 80000,
+    "highAlchGpPerHour": 600000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 30000,
+    "replacementCostsPerHour": 30000,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 100000,
+    "typicalGpPerHour": 650000,
+    "maxGpPerHour": 950000,
+    "immediateGpPerHour": 650000,
+    "sustainableGpPerHour": 650000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Rune/Adamant weapons & armour",
+      "Battlestaves"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Blighted supplies",
+      "Steel cannonballs",
+      "Gold ore"
+    ],
+    "xpPerHour": {
+      "Strength": 45000
+    },
+    "limitations": [
+      "Drops reduced by 70% without Medium Wilderness Diary",
+      "Multi-combat area with active PKers"
+    ],
+    "preparationSteps": [
+      "Complete Medium Wilderness Diary",
+      "Wear ultra-budget 3-item setup"
+    ],
+    "executionSteps": [
+      "Pray Protect from Magic and melee Zombie Pirates",
+      "Bank via Ferox Enclave regularly"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "zombie_pirates_wilderness",
+    "name": "Zombie Pirates (Chaos Temple)",
+    "primaryCategory": "WILDERNESS",
+    "description": "Slay Zombie Pirates at the Wilderness Chaos Temple for noted alchables, blighted supplies, cannonballs, and runes.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "WILDERNESS",
+      "PVM",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 1135,
+    "location": "East/West Wilderness Green Dragons (Lv 13-22 Wildy)",
+    "teleports": [
+      "Ring of dueling (Ferox Enclave)"
+    ],
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Attack": 60,
+      "Strength": 60,
+      "Crafting": 63
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "MEDIUM",
+    "risk": "EXTREME_WILDERNESS",
+    "wilderness": true,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": false,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 420000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 30000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 265000,
+    "typicalGpPerHour": 390000,
+    "maxGpPerHour": 496000,
+    "immediateGpPerHour": 390000,
+    "sustainableGpPerHour": 390000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Green d'hide body (HA 4,680 GP)"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "180-320 Dragon bones/hr",
+      "Ensouled dragon heads"
+    ],
+    "xpPerHour": {
+      "Strength": 65000,
+      "Prayer": 120000
+    },
+    "limitations": [],
+    "preparationSteps": [
+      "Bring Anti-dragon shield, Looting bag, Dragon scimitar/Lance"
+    ],
+    "executionSteps": [
+      "Kill Green Dragons and loot hides + bones",
+      "Bank at Ferox Enclave",
+      "Craft hides into Green d'hide bodies and High Alch"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "green_dragons_wilderness",
+    "name": "Green Dragons (Wilderness)",
+    "primaryCategory": "WILDERNESS",
+    "description": "Kill Green Dragons north of Ferox Enclave for Dragon bones (70+ Prayer) while tanning/crafting/alching Green dragonhide bodies for GP.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "LATE_GAME",
+      "REVENANTS",
+      "WILDERNESS",
+      "PVM",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15428603,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 21810,
+    "location": "Revenant Caves (Lv 25-32 Wildy, Singles-Plus)",
+    "teleports": [
+      "Burning amulet",
+      "Wilderness Obelisk (27)",
+      "Revenant cave teleport"
+    ],
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Ranged": 75,
+      "Agility": 65,
+      "Magic": 55
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 100000,
+    "intensity": "HIGH",
+    "risk": "EXTREME_WILDERNESS",
+    "wilderness": true,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": false,
+    "rawCoinsPerHour": 60000,
+    "highAlchGpPerHour": 780000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 480000,
+    "supplyCostsPerHour": 42000,
+    "replacementCostsPerHour": 120000,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 600000,
+    "typicalGpPerHour": 1158000,
+    "maxGpPerHour": 2200000,
+    "immediateGpPerHour": 1158000,
+    "sustainableGpPerHour": 1158000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Rune/Dragon equipment",
+      "Bracelet of ethereum",
+      "Battlestaves",
+      "Onyx bolt tips"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Revenant ether",
+      "Blighted supplies",
+      "Wilderness weapons (5x on Krystilia task)"
+    ],
+    "xpPerHour": {
+      "Ranged": 65000
+    },
+    "limitations": [
+      "100k GP cave fee lost on death",
+      "Ancient artefacts are ALWAYS lost on death and require Bounty Hunter world Emblem Trader",
+      "2-tick teleport delay without Hard Wildy Diary"
+    ],
+    "preparationSteps": [
+      "Pay 100k cave entry fee",
+      "Equip Salve amulet (ei), charged Bracelet of ethereum, Magic shortbow (i), Black d'hide, Royal seed pod"
+    ],
+    "executionSteps": [
+      "Kill Southern Revenant Orks (below Lv 30 Wildy)",
+      "Bank immediately upon receiving Ancient Artefacts",
+      "Use Revenants tab to model exact skull/task probabilities"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "revenants_orks_mid",
+    "name": "Revenants \u2014 Orks (Below Lv 30 Wildy)",
+    "primaryCategory": "REVENANTS",
+    "description": "Farm Revenant Orks in the Revenant Caves for High Alch drops, Ancient Artefacts (500k-16M GP), Revenant ether, and Wilderness weapons.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Revenants",
+    "wikiPageTitle": "Revenants"
+  },
+  {
+    "categories": [
+      "LATE_GAME",
+      "ENDGAME",
+      "REVENANTS",
+      "WILDERNESS",
+      "PVM",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15329309,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 22305,
+    "location": "North Revenant Caves (Lv 33-40 Wildy, Singles-Plus)",
+    "teleports": [
+      "Revenant cave teleport",
+      "Burning amulet (Lava Maze)"
+    ],
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Ranged": 85,
+      "Defence": 75,
+      "Agility": 75
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 100000,
+    "intensity": "HIGH",
+    "risk": "EXTREME_WILDERNESS",
+    "wilderness": true,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": false,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 1050000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 750000,
+    "supplyCostsPerHour": 55000,
+    "replacementCostsPerHour": 180000,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 900000,
+    "typicalGpPerHour": 1565000,
+    "maxGpPerHour": 3000000,
+    "immediateGpPerHour": 1565000,
+    "sustainableGpPerHour": 1565000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Dragon platelegs/plateskirt",
+      "Rune equipment",
+      "Bracelet of ethereum",
+      "Onyx bolt tips"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Revenant ether",
+      "Wilderness weapons (5x on Krystilia Revenants task)",
+      "Magic/Yew seeds"
+    ],
+    "xpPerHour": {
+      "Ranged": 75000
+    },
+    "limitations": [
+      "Above Lv 30 Wilderness \u2014 must run south before teleporting",
+      "High PKer traffic; not recommended for HCIM"
+    ],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "revenants_knights_dragons_high",
+    "name": "Revenants \u2014 Knights & Dragons (High Tier)",
+    "primaryCategory": "REVENANTS",
+    "description": "Farm high-level Revenant Knights and Dragons for maximum Ancient Artefact & Wilderness weapon drop rates and guaranteed main-table loot.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Revenant_dragon",
+    "wikiPageTitle": "Revenant dragon"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "LATE_GAME",
+      "WILDERNESS",
+      "SLAYER",
+      "PVM"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 1127,
+    "location": "Wilderness Slayer Cave & Wilderness",
+    "teleports": [
+      "Ferox Enclave",
+      "Burning amulet"
+    ],
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Slayer": 50
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "MEDIUM",
+    "risk": "EXTREME_WILDERNESS",
+    "wilderness": true,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": false,
+    "rawCoinsPerHour": 90000,
+    "highAlchGpPerHour": 480000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 40000,
+    "replacementCostsPerHour": 40000,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 300000,
+    "typicalGpPerHour": 490000,
+    "maxGpPerHour": 1200000,
+    "immediateGpPerHour": 490000,
+    "sustainableGpPerHour": 490000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Larran's chest alchables",
+      "Task rune/dragon drops"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Larran's keys",
+      "Blighted supplies"
+    ],
+    "xpPerHour": {
+      "Slayer": 32000
+    },
+    "limitations": [],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "wilderness_slayer_krystilia",
+    "name": "Wilderness Slayer (Krystilia)",
+    "primaryCategory": "WILDERNESS",
+    "description": "Complete Wilderness Slayer tasks for Larran's keys, Slayer points (25/task), alchable drops, and 5x boosted Revenants weapon tasks.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Wilderness",
+    "wikiPageTitle": "Wilderness"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "LATE_GAME",
+      "WILDERNESS",
+      "PVM",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15397210,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 4087,
+    "location": "Skeletal Tomb / Web Chasm / Hunter's End (Lv 21-31 Wildy)",
+    "teleports": [
+      "Ring of wealth",
+      "Ferox Enclave",
+      "Royal seed pod"
+    ],
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Attack": 75,
+      "Strength": 80
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [
+      "wilderness_medium"
+    ],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 50000,
+    "intensity": "HIGH",
+    "risk": "EXTREME_WILDERNESS",
+    "wilderness": true,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": false,
+    "rawCoinsPerHour": 150000,
+    "highAlchGpPerHour": 680000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 60000,
+    "replacementCostsPerHour": 90000,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 450000,
+    "typicalGpPerHour": 680000,
+    "maxGpPerHour": 1100000,
+    "immediateGpPerHour": 680000,
+    "sustainableGpPerHour": 680000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Rune pickaxe",
+      "Rune 2h sword",
+      "Dragon 2h sword"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Voidwaker pieces",
+      "Dragon pickaxe",
+      "Gold ore",
+      "Dragon bones"
+    ],
+    "xpPerHour": {
+      "Strength": 55000
+    },
+    "limitations": [
+      "50,000 GP cave entry fee lost on death",
+      "Requires Medium Wilderness Diary to enter caves"
+    ],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "wilderness_singles_bosses",
+    "name": "Wilderness Singles Bosses (Calvar'ion / Spindel / Artio)",
+    "primaryCategory": "WILDERNESS",
+    "description": "Farm Singles-Plus Wilderness bosses for Dragon pickaxe, Voidwaker pieces, raw GP, alchables, and massive skilling supply drops.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Calvar%27ion",
+    "wikiPageTitle": "Calvar'ion"
+  },
+  {
+    "categories": [
+      "EARLY_GAME",
+      "SAILING",
+      "SKILLING",
+      "LOW_INTENSITY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15428985,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 33074,
+    "location": "Coastal Oceans & Storm Tempor",
+    "teleports": [
+      "Port Sarim",
+      "Sailors' amulet (once unlocked)"
+    ],
+    "requiredSkills": {
+      "Sailing": 15
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Pandemonium"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 15000,
+    "intensity": "AFK",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 10000,
+    "highAlchGpPerHour": 25000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 2000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 60000,
+    "minGpPerHour": 15000,
+    "typicalGpPerHour": 33000,
+    "maxGpPerHour": 55000,
+    "immediateGpPerHour": 33000,
+    "sustainableGpPerHour": 33000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Sawmill coupons",
+      "Sailors' amulet (inert)",
+      "Hemp & Flax seeds"
+    ],
+    "xpPerHour": {
+      "Sailing": 22000
+    },
+    "limitations": [
+      "Direct coin profit stays modest until Level 53 Sailing unlocks Large shipwrecks for High Alching"
+    ],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "sailing_salvaging_early",
+    "name": "Shipwreck Salvaging \u2014 Early (Lv 15-35 Sailing)",
+    "primaryCategory": "SAILING",
+    "description": "Low-intensity Sailing gathering at Small, Fisherman's, and Barracuda shipwrecks for AFK Sailing XP, Sawmill coupons, and Sailors' amulet.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Shipwreck_salvaging",
+    "wikiPageTitle": "Shipwreck salvaging"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "SAILING",
+      "SKILLING",
+      "HIGH_ALCHEMY",
+      "LOW_INTENSITY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15428985,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 33074,
+    "location": "Open Ocean & Pirate Waters",
+    "teleports": [
+      "Sailors' amulet",
+      "Boat Teleport focus"
+    ],
+    "requiredSkills": {
+      "Sailing": 53,
+      "Magic": 55
+    },
+    "recommendedSkills": {
+      "Construction": 42
+    },
+    "requiredQuests": [
+      "Pandemonium"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "AFK",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 25000,
+    "highAlchGpPerHour": 125000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 12000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 95000,
+    "minGpPerHour": 95000,
+    "typicalGpPerHour": 138000,
+    "maxGpPerHour": 185000,
+    "immediateGpPerHour": 138000,
+    "sustainableGpPerHour": 138000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Facility bottle (empty) [HA 34,615 GP]",
+      "Jewellery & salvage equipment"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Camphor/Cotton seeds",
+      "Dragon cannonballs (Lv 64)",
+      "Gems"
+    ],
+    "xpPerHour": {
+      "Sailing": 52000
+    },
+    "limitations": [],
+    "preparationSteps": [
+      "Build a Sloop with 2 Salvaging hooks and an on-boat Salvaging station (42 Sailing, 34 Con)",
+      "Hire 1-2 crewmates",
+      "Bring Rune pouch with High Alch runes"
+    ],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "sailing_salvaging_mid",
+    "name": "Shipwreck Salvaging \u2014 Large & Pirate (Lv 53-64 Sailing)",
+    "primaryCategory": "SAILING",
+    "description": "Salvage Large (53) and Pirate (64) shipwrecks with a Sloop and on-boat Salvaging station, High Alching Facility bottles (34,615 GP) and valuables at sea.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Shipwreck_salvaging",
+    "wikiPageTitle": "Shipwreck salvaging"
+  },
+  {
+    "categories": [
+      "LATE_GAME",
+      "SAILING",
+      "SKILLING",
+      "HIGH_ALCHEMY",
+      "LOW_INTENSITY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15428985,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 31979,
+    "location": "Tangled Kelp / Northern Ocean / Merchant Sea Routes",
+    "teleports": [
+      "Sailors' amulet",
+      "Greater teleport focus"
+    ],
+    "requiredSkills": {
+      "Sailing": 73,
+      "Magic": 55
+    },
+    "recommendedSkills": {
+      "Sailing": 87,
+      "Construction": 78
+    },
+    "requiredQuests": [
+      "Pandemonium"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "AFK",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 45000,
+    "highAlchGpPerHour": 275000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 22000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 185000,
+    "minGpPerHour": 200000,
+    "typicalGpPerHour": 298000,
+    "maxGpPerHour": 380000,
+    "immediateGpPerHour": 298000,
+    "sustainableGpPerHour": 298000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Facility bottle (empty) [HA 34,615 GP]",
+      "Ironwood repair kit [HA 2,400 GP]"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Dragon cannon barrel",
+      "Dragon nails & cannonballs",
+      "Ironwood/Rosewood seeds"
+    ],
+    "xpPerHour": {
+      "Sailing": 95000
+    },
+    "limitations": [],
+    "preparationSteps": [
+      "Equip Sloop with 2x Rune/Dragon salvaging hooks, Salvaging station, Crystal extractor, Keg of whirlpool surprise",
+      "Assign Cabin Boy Jenkins & Jolly Jim (Deckhandiness 4)"
+    ],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "sailing_salvaging_high",
+    "name": "Shipwreck Salvaging \u2014 Mercenary/Fremennik/Merchant (Lv 73-87)",
+    "primaryCategory": "SAILING",
+    "description": "Top AFK Sailing money maker: salvage Mercenary (73), Fremennik (80), or Merchant (87) shipwrecks for double alch profit, Facility bottles, Ironwood kits, and dragon boat parts.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Shipwreck_salvaging",
+    "wikiPageTitle": "Shipwreck salvaging"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "SAILING",
+      "THIEVING",
+      "SKILLING"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15383486,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 1617,
+    "location": "Port Roberts (Ocean Island)",
+    "teleports": [
+      "Sailors' amulet",
+      "Boat navigation"
+    ],
+    "requiredSkills": {
+      "Sailing": 50,
+      "Thieving": 50
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Pandemonium"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "MEDIUM",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 15000,
+    "highAlchGpPerHour": 140000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 5000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 120000,
+    "minGpPerHour": 90000,
+    "typicalGpPerHour": 150000,
+    "maxGpPerHour": 230000,
+    "immediateGpPerHour": 150000,
+    "sustainableGpPerHour": 150000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Gems",
+      "Ores",
+      "Cannonballs"
+    ],
+    "xpPerHour": {
+      "Thieving": 150000
+    },
+    "limitations": [],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "sailing_port_roberts_stalls",
+    "name": "Port Roberts Stall Thieving (Sailing)",
+    "primaryCategory": "SAILING",
+    "description": "Sail to Port Roberts (50 Sailing) and thieve island stalls for fast Thieving XP, gems, ores, and cannonballs.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_Guide/Sailing",
+    "wikiPageTitle": "Ironman Guide/Sailing"
+  },
+  {
+    "categories": [
+      "LATE_GAME",
+      "SAILING",
+      "SKILLING",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15383486,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 451,
+    "location": "Charred Island",
+    "teleports": [
+      "Greater teleport focus",
+      "Boat from nearest port"
+    ],
+    "requiredSkills": {
+      "Sailing": 62,
+      "Mining": 85,
+      "Smithing": 85,
+      "Magic": 55
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Pandemonium"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "MEDIUM",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 1350000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 120000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 900000,
+    "typicalGpPerHour": 1230000,
+    "maxGpPerHour": 1550000,
+    "immediateGpPerHour": 1230000,
+    "sustainableGpPerHour": 1230000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Rune shortsword (HA 12,480 GP)"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [],
+    "xpPerHour": {
+      "Mining": 35000,
+      "Smithing": 40000
+    },
+    "limitations": [
+      "Reserve some Runite bars for Toxic Blowpipe Rune darts before alching everything"
+    ],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "sailing_charred_island_runite",
+    "name": "Charred Island Runite Mining + Alch (Sailing)",
+    "primaryCategory": "SAILING",
+    "description": "Mine 4 clustered Runite rocks on Charred Island (~150 Runite ore/hr), smelt at Blast Furnace, smith Rune shortswords, and High Alch.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_Guide/Sailing",
+    "wikiPageTitle": "Ironman Guide/Sailing"
+  },
+  {
+    "categories": [
+      "LATE_GAME",
+      "SAILING",
+      "SKILLING"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15383486,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 31979,
+    "location": "Deep Sea Fishing Grounds",
+    "teleports": [],
+    "requiredSkills": {
+      "Sailing": 65,
+      "Fishing": 83,
+      "Construction": 61
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Pandemonium"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "MEDIUM",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 15000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 15000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 1500000,
+    "resourceSavingsPerHour": 450000,
+    "minGpPerHour": 0,
+    "typicalGpPerHour": 0,
+    "maxGpPerHour": 25000,
+    "immediateGpPerHour": 0,
+    "sustainableGpPerHour": 0,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Halibut (combo food)",
+      "Marlin (best single-bite food)"
+    ],
+    "xpPerHour": {
+      "Fishing": 65000,
+      "Sailing": 25000
+    },
+    "limitations": [
+      "Main-account GE guides quote ~1.5M GP/hr, but Ironmen cannot sell fish on the GE \u2014 this is a PvM food supply method, not a raw GP method!"
+    ],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "sailing_deep_sea_trawling",
+    "name": "Deep Sea Trawling (Halibut & Marlin \u2014 Supplies)",
+    "primaryCategory": "SAILING",
+    "description": "Trawl deep-sea fishing grounds for Halibut (65 Sailing, 83 Fishing) and Marlin (78 Sailing, 91 Fishing). Valued as top PvM food savings, NOT liquid Ironman GP.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_Guide/Sailing",
+    "wikiPageTitle": "Ironman Guide/Sailing"
+  },
+  {
+    "categories": [
+      "ENDGAME",
+      "SAILING",
+      "PVM",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15383486,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 32115,
+    "location": "Grimstone Island (Northern Ocean)",
+    "teleports": [],
+    "requiredSkills": {
+      "Sailing": 87,
+      "Construction": 72
+    },
+    "recommendedSkills": {
+      "Attack": 85,
+      "Strength": 85,
+      "Ranged": 85
+    },
+    "requiredQuests": [
+      "Pandemonium",
+      "Making Friends with My Arm"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "MEDIUM",
+    "risk": "MEDIUM",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": false,
+    "rawCoinsPerHour": 60000,
+    "highAlchGpPerHour": 580000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 70000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 420000,
+    "minGpPerHour": 420000,
+    "typicalGpPerHour": 570000,
+    "maxGpPerHour": 750000,
+    "immediateGpPerHour": 570000,
+    "sustainableGpPerHour": 570000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Rune/Dragon equipment"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "High-tier Prayer bones",
+      "Boat upgrade materials"
+    ],
+    "xpPerHour": {
+      "Strength": 75000,
+      "Prayer": 90000
+    },
+    "limitations": [],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "sailing_grimstone_frost_dragons",
+    "name": "Grimstone Island Frost Dragons (Sailing PvM)",
+    "primaryCategory": "SAILING",
+    "description": "Sail to Grimstone Island (87 Sailing) to fight Frost Dragons for high-tier alchables, Prayer bones, and boat upgrades.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_Guide/Sailing",
+    "wikiPageTitle": "Ironman Guide/Sailing"
+  },
+  {
+    "categories": [
+      "LATE_GAME",
+      "ENDGAME",
+      "PVM",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 25859,
+    "location": "Prifddinas (The Gauntlet)",
+    "teleports": [
+      "Teleport crystal",
+      "Prifddinas POH"
+    ],
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Ranged": 85,
+      "Magic": 85,
+      "Defence": 80
+    },
+    "requiredQuests": [
+      "Song of the Elves"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "VERY_HIGH",
+    "risk": "HIGH",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": false,
+    "rawCoinsPerHour": 180000,
+    "highAlchGpPerHour": 720000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 0,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 700000,
+    "typicalGpPerHour": 900000,
+    "maxGpPerHour": 1200000,
+    "immediateGpPerHour": 900000,
+    "sustainableGpPerHour": 900000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Rune platebody",
+      "Rune platelegs",
+      "Rune halberd",
+      "Dragon halberd",
+      "Battlestaves"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Enhanced crystal weapon seed",
+      "Crystal armour seeds",
+      "Crystal shards",
+      "Dragon arrows"
+    ],
+    "xpPerHour": {
+      "Ranged": 16000,
+      "Magic": 8000
+    },
+    "limitations": [
+      "Unsafe death for Hardcore Ironman!",
+      "High mechanical skill floor"
+    ],
+    "preparationSteps": [
+      "Complete Song of the Elves",
+      "Zero gear or supply cost required"
+    ],
+    "executionSteps": [
+      "Complete T1 or T2 prep in 7:30",
+      "Defeat Corrupted Hunllef (~5-7 kills/hr)",
+      "High Alch rune/dragon drops"
+    ],
+    "tips": [],
+    "alternatives": [],
+    "id": "corrupted_gauntlet",
+    "name": "Corrupted Gauntlet",
+    "primaryCategory": "LATE_GAME",
+    "description": "Zero-supply-cost endgame Ironman milestone printing raw coins, rune/dragon alchables, battlestaves, gems, crystal shards, and Bow of Faerdhinen.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "LATE_GAME",
+      "ENDGAME",
+      "PVM",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 2499,
+    "location": "Ungael",
+    "teleports": [
+      "Fremennik sea boots 4",
+      "Lunar Isle POH kick"
+    ],
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Attack": 85,
+      "Strength": 85,
+      "Ranged": 85
+    },
+    "requiredQuests": [
+      "Dragon Slayer II"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "HIGH",
+    "risk": "HIGH",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": false,
+    "rawCoinsPerHour": 150000,
+    "highAlchGpPerHour": 1430000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 80000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 1000000,
+    "typicalGpPerHour": 1500000,
+    "maxGpPerHour": 1900000,
+    "immediateGpPerHour": 1500000,
+    "sustainableGpPerHour": 1500000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Rune longsword",
+      "Rune kiteshield",
+      "Battlestaves",
+      "Dragonhide bodies",
+      "Dragon platelegs/plateskirt"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Superior dragon bones",
+      "Dragon bolts/darts/arrows",
+      "Blue dragon scales"
+    ],
+    "xpPerHour": {
+      "Slayer": 26000,
+      "Prayer": 72000
+    },
+    "limitations": [
+      "100,000 GP item reclaim on death; unsafe for HCIM"
+    ],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "vorkath_pvm",
+    "name": "Vorkath",
+    "primaryCategory": "LATE_GAME",
+    "description": "Consistent endgame boss yielding ~1.5M GP/hr in alchables and dragonhide bodies alongside massive banked Prayer and Crafting XP.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "ENDGAME",
+      "PVM",
+      "SLAYER",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 1401,
+    "location": "Karuulm Slayer Dungeon",
+    "teleports": [
+      "Rada's blessing 3/4",
+      "Fairy ring CIR"
+    ],
+    "requiredSkills": {
+      "Slayer": 95
+    },
+    "recommendedSkills": {
+      "Ranged": 90,
+      "Attack": 90,
+      "Strength": 90
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "HIGH",
+    "risk": "HIGH",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": false,
+    "rawCoinsPerHour": 450000,
+    "highAlchGpPerHour": 1650000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 120000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 1400000,
+    "typicalGpPerHour": 1980000,
+    "maxGpPerHour": 2600000,
+    "immediateGpPerHour": 1980000,
+    "sustainableGpPerHour": 1980000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Mystic battlestaves",
+      "Mystic robe pieces",
+      "Rune platebody/legs",
+      "Dragon battleaxe/longsword"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Hydra bones",
+      "Hydra's claw",
+      "Ferocious gloves"
+    ],
+    "xpPerHour": {
+      "Slayer": 38000
+    },
+    "limitations": [
+      "Requires 95 Slayer and an active Konar Hydra task"
+    ],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "alchemical_hydra",
+    "name": "Alchemical Hydra (Slayer Task)",
+    "primaryCategory": "ENDGAME",
+    "description": "Premier Ironman endgame Slayer GP generator dropping massive coin stacks, Mystic battlestaves, and rune/dragon alchables.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "LATE_GAME",
+      "PVM",
+      "HIGH_ALCHEMY",
+      "LOW_INTENSITY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 2363,
+    "location": "Lithkren Vault",
+    "teleports": [
+      "Digsite pendant (Lithkren)"
+    ],
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Attack": 85,
+      "Strength": 85,
+      "Defence": 85
+    },
+    "requiredQuests": [
+      "Dragon Slayer II"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "LOW",
+    "risk": "MEDIUM",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": false,
+    "rawCoinsPerHour": 50000,
+    "highAlchGpPerHour": 1020000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 70000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 800000,
+    "typicalGpPerHour": 1000000,
+    "maxGpPerHour": 1300000,
+    "immediateGpPerHour": 1000000,
+    "sustainableGpPerHour": 1000000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Rune platebody",
+      "Rune platelegs",
+      "Dragon platelegs/plateskirt",
+      "Runite bars -> Rune shortswords"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Dragon bones",
+      "Wrath runes",
+      "Dragon bolts (unf)"
+    ],
+    "xpPerHour": {
+      "Strength": 70000
+    },
+    "limitations": [],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "rune_dragons",
+    "name": "Rune Dragons",
+    "primaryCategory": "LATE_GAME",
+    "description": "Low-effort post-DS2 combat yielding ~1M GP/hr in alchables, runite bars, and dragon bolts.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "LATE_GAME",
+      "PVM",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 1391,
+    "location": "Zul-Andra",
+    "teleports": [
+      "Fairy ring BJS",
+      "Zul-Andra teleport"
+    ],
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Magic": 80,
+      "Ranged": 80
+    },
+    "requiredQuests": [
+      "Regicide"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "HIGH",
+    "risk": "HIGH",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": false,
+    "rawCoinsPerHour": 40000,
+    "highAlchGpPerHour": 520000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 80000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 450000,
+    "minGpPerHour": 350000,
+    "typicalGpPerHour": 480000,
+    "maxGpPerHour": 750000,
+    "immediateGpPerHour": 480000,
+    "sustainableGpPerHour": 480000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Battlestaves",
+      "Dragon halberd",
+      "Dragon med helm",
+      "Runite ore/bars"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Zulrah's scales",
+      "Manta rays",
+      "Flax/Pure essence",
+      "Magic/Torstol seeds"
+    ],
+    "xpPerHour": {
+      "Magic": 35000,
+      "Ranged": 25000
+    },
+    "limitations": [
+      "Most GE loot value is in scales/supplies rather than spendable liquid GP"
+    ],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "zulrah_pvm",
+    "name": "Zulrah",
+    "primaryCategory": "LATE_GAME",
+    "description": "Consistent boss providing Blowpipe/Trident upgrades, Zulrah's scales, raw skilling supplies, and moderate alchables.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "LATE_GAME",
+      "ENDGAME",
+      "PVM",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 1079,
+    "location": "Ghorrock Dungeon (Weiss)",
+    "teleports": [
+      "Icy basalt (Weiss)"
+    ],
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Ranged": 85,
+      "Magic": 85
+    },
+    "requiredQuests": [
+      "Secrets of the North"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "HIGH",
+    "risk": "HIGH",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": false,
+    "rawCoinsPerHour": 80000,
+    "highAlchGpPerHour": 1150000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 90000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 350000,
+    "minGpPerHour": 850000,
+    "typicalGpPerHour": 1140000,
+    "maxGpPerHour": 1600000,
+    "immediateGpPerHour": 1140000,
+    "sustainableGpPerHour": 1140000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Rune platelegs",
+      "Dragon plateskirt",
+      "Adamantite/Runite ore"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Ancient essence",
+      "Ranarr & Snapdragon seeds",
+      "Venator shards"
+    ],
+    "xpPerHour": {
+      "Ranged": 45000
+    },
+    "limitations": [],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "phantom_muspah",
+    "name": "Phantom Muspah",
+    "primaryCategory": "LATE_GAME",
+    "description": "High-yield solo boss dropping frequent rune/dragon alchables, Ancient essence, ranarr/snapdragon seeds, and Venator shards.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "ENDGAME",
+      "PVM",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 9245,
+    "location": "Mount Quidamortem / Necropolis",
+    "teleports": [
+      "Xeric's talisman",
+      "Fairy ring AKP"
+    ],
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Attack": 85,
+      "Strength": 85,
+      "Ranged": 85,
+      "Magic": 85
+    },
+    "requiredQuests": [
+      "Beneath Cursed Sands"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 0,
+    "intensity": "VERY_HIGH",
+    "risk": "HIGH",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": false,
+    "frequencyLabel": "",
+    "activeMinutesPerExecution": 0,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": false,
+    "rawCoinsPerHour": 120000,
+    "highAlchGpPerHour": 780000,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 120000,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 500000,
+    "minGpPerHour": 450000,
+    "typicalGpPerHour": 780000,
+    "maxGpPerHour": 1300000,
+    "immediateGpPerHour": 780000,
+    "sustainableGpPerHour": 780000,
+    "sustainability": "SUSTAINABLE",
+    "alchableItems": [
+      "Onyx bolt tips -> Onyx bolts (e) (HA 9,000 GP)",
+      "Rune/Dragon equipment"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Megarare upgrades",
+      "Herbs & Seeds",
+      "Blood/Soul/Death runes"
+    ],
+    "xpPerHour": {},
+    "limitations": [
+      "Liquid GP/hr is lower than GE averages because raid purples are kept by Ironmen"
+    ],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "raids_cox_toa",
+    "name": "Raids (Chambers of Xeric / Tombs of Amascut)",
+    "primaryCategory": "ENDGAME",
+    "description": "Endgame raids dropping high-tier upgrades plus consistent stacks of alchables, onyx bolt tips, ores, gems, and runes.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "PASSIVE",
+      "HIGH_ALCHEMY"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 1391,
+    "location": "Zaff's Superior Staffs (Varrock)",
+    "teleports": [
+      "Varrock Teleport"
+    ],
+    "requiredSkills": {
+      "Crafting": 66,
+      "Magic": 55
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [
+      "varrock_medium"
+    ],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 210000,
+    "intensity": "LOW",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": true,
+    "frequencyLabel": "Daily (00:00 UTC reset)",
+    "activeMinutesPerExecution": 6,
+    "gpPerExecution": 126000,
+    "gpPerDay": 126000,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 0,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 0,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 0,
+    "typicalGpPerHour": 0,
+    "maxGpPerHour": 0,
+    "immediateGpPerHour": 0,
+    "sustainableGpPerHour": 0,
+    "sustainability": "DAILY_CAPPED",
+    "alchableItems": [
+      "Air/Water/Earth/Fire battlestaff (HA 9,300 GP)"
+    ],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [],
+    "xpPerHour": {},
+    "limitations": [
+      "Capped daily by Varrock Diary tier (15/30/60/120)",
+      "Never extrapolated to fake hourly GP/hr"
+    ],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "zaffs_daily_battlestaves",
+    "name": "Zaff's Daily Battlestaves (Varrock Diary)",
+    "primaryCategory": "PASSIVE",
+    "description": "Purchase 15/30/60/120 discounted battlestaves daily from Zaff (7,000 GP each), attach elemental orbs, and High Alch for 9,300 GP each (~2,100 GP net profit/staff).",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "MID_GAME",
+      "PASSIVE"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 8782,
+    "location": "Miscellania Castle",
+    "teleports": [
+      "Ring of wealth (Miscellania)",
+      "Fairy ring CIP"
+    ],
+    "requiredSkills": {},
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Throne of Miscellania",
+      "Royal Trouble"
+    ],
+    "requiredDiaries": [],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 750000,
+    "intensity": "AFK",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": true,
+    "frequencyLabel": "Daily upkeep (75,000 GP/day)",
+    "activeMinutesPerExecution": 2,
+    "gpPerExecution": 0,
+    "gpPerDay": 0,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 0,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 0,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 0,
+    "minGpPerHour": 0,
+    "typicalGpPerHour": 0,
+    "maxGpPerHour": 0,
+    "immediateGpPerHour": 0,
+    "sustainableGpPerHour": 0,
+    "sustainability": "PASSIVE_RESOURCE_GENERATOR",
+    "alchableItems": [],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "Herbs",
+      "Teak/Mahogany logs (Construction & Sailing)",
+      "Coal (Blast Furnace)",
+      "Maple logs & Flax"
+    ],
+    "xpPerHour": {},
+    "limitations": [
+      "Net coin sink (-75k GP/day) unless converting maple logs/coal into alchables; classified strictly as resource savings"
+    ],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "managing_miscellania",
+    "name": "Managing Miscellania (Resource Generator)",
+    "primaryCategory": "PASSIVE",
+    "description": "Invest 75,000 GP/day into Kingdom coffers to passively generate Teak/Mahogany logs, Herbs, Coal, and Maples/Flax for Fletching & Smithing.",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  },
+  {
+    "categories": [
+      "EARLY_GAME",
+      "PASSIVE"
+    ],
+    "secondarySources": [],
+    "wikiRevisionId": 15427804,
+    "lastUpdated": "2026-12-17",
+    "confidence": "HIGH",
+    "iconItemId": 560,
+    "location": "West Ardougne",
+    "teleports": [
+      "Ardougne Cloak",
+      "Ardougne Teleport"
+    ],
+    "requiredSkills": {},
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Gertrude's Cat"
+    ],
+    "requiredDiaries": [
+      "ardougne_easy"
+    ],
+    "requiredItemIds": [],
+    "recommendedEquipmentIds": [],
+    "requiredUnlocks": [],
+    "recommendedNotes": [],
+    "initialCapitalGp": 100,
+    "intensity": "AFK",
+    "risk": "SAFE",
+    "wilderness": false,
+    "oneTime": false,
+    "passiveOrDaily": true,
+    "frequencyLabel": "Every ~3 hours (~200 Death runes)",
+    "activeMinutesPerExecution": 3,
+    "gpPerExecution": 18000,
+    "gpPerDay": 54000,
+    "compatibleModes": [
+      "IRONMAN",
+      "HARDCORE_IRONMAN",
+      "ULTIMATE_IRONMAN",
+      "GROUP_IRONMAN",
+      "HARDCORE_GROUP_IRONMAN",
+      "UNRANKED_GROUP_IRONMAN"
+    ],
+    "uimViable": true,
+    "hcimSafe": true,
+    "rawCoinsPerHour": 0,
+    "highAlchGpPerHour": 0,
+    "npcShopGpPerHour": 0,
+    "artefactConversionGpPerHour": 0,
+    "supplyCostsPerHour": 0,
+    "replacementCostsPerHour": 0,
+    "geReferencePerHour": 0,
+    "resourceSavingsPerHour": 12000,
+    "minGpPerHour": 0,
+    "typicalGpPerHour": 0,
+    "maxGpPerHour": 0,
+    "immediateGpPerHour": 0,
+    "sustainableGpPerHour": 0,
+    "sustainability": "PASSIVE_TIME_GATED",
+    "alchableItems": [],
+    "shopSellableItems": [],
+    "nonMonetaryResources": [
+      "200 Death runes per cat (~36,000 GP shop savings or 18,000 GP sold to Ali Morrisane)"
+    ],
+    "xpPerHour": {},
+    "limitations": [
+      "Feed & stroke kitten every ~20 minutes; primarily saves rune shop GP"
+    ],
+    "preparationSteps": [],
+    "executionSteps": [],
+    "tips": [],
+    "alternatives": [],
+    "id": "raising_kittens_death_runes",
+    "name": "Raising Kittens for Death Runes (Passive)",
+    "primaryCategory": "PASSIVE",
+    "description": "Raise kittens passively while skilling/questing (~3 hours) and trade grown cats to West Ardougne civilians for 200 Death runes (with Easy Ardougne Diary).",
+    "primarySourceUrl": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "wikiPageTitle": "Ironman money making guide"
+  }
+]

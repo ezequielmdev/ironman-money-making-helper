@@ -1,0 +1,142 @@
+[
+  {
+    "id": "wiki_ironman_mmg",
+    "pageTitle": "Ironman money making guide",
+    "pageId": 240412,
+    "revisionId": 15427804,
+    "revisionTimestamp": "2026-12-07T08:31:06Z",
+    "url": "https://oldschool.runescape.wiki/w/Ironman_money_making_guide",
+    "license": "CC BY-SA 4.0",
+    "category": "PRIMARY_GUIDE"
+  },
+  {
+    "id": "wiki_mmg",
+    "pageTitle": "Money making guide",
+    "pageId": 12172,
+    "revisionId": 15318256,
+    "revisionTimestamp": "2026-08-24T20:24:44Z",
+    "url": "https://oldschool.runescape.wiki/w/Money_making_guide",
+    "license": "CC BY-SA 4.0",
+    "category": "SECONDARY_GUIDE"
+  },
+  {
+    "id": "wiki_ironman_guide",
+    "pageTitle": "Ironman guide",
+    "pageId": 46367,
+    "revisionId": 15382330,
+    "revisionTimestamp": "2026-10-26T02:17:05Z",
+    "url": "https://oldschool.runescape.wiki/w/Ironman_Guide",
+    "license": "CC BY-SA 4.0",
+    "category": "PRIMARY_GUIDE"
+  },
+  {
+    "id": "wiki_ironman_mode",
+    "pageTitle": "Ironman Mode",
+    "pageId": 41881,
+    "revisionId": 15430731,
+    "revisionTimestamp": "2026-12-10T19:41:05Z",
+    "url": "https://oldschool.runescape.wiki/w/Ironman_Mode",
+    "license": "CC BY-SA 4.0",
+    "category": "MECHANICS"
+  },
+  {
+    "id": "wiki_high_alch",
+    "pageTitle": "High Level Alchemy",
+    "pageId": 11385,
+    "revisionId": 15411848,
+    "revisionTimestamp": "2026-11-22T08:46:31Z",
+    "url": "https://oldschool.runescape.wiki/w/High_Level_Alchemy",
+    "license": "CC BY-SA 4.0",
+    "category": "MECHANICS"
+  },
+  {
+    "id": "wiki_shop",
+    "pageTitle": "Shop",
+    "pageId": 16123,
+    "revisionId": 15329432,
+    "revisionTimestamp": "2026-09-03T13:21:30Z",
+    "url": "https://oldschool.runescape.wiki/w/Shop",
+    "license": "CC BY-SA 4.0",
+    "category": "SHOPS"
+  },
+  {
+    "id": "wiki_revenants",
+    "pageTitle": "Revenants",
+    "pageId": 82822,
+    "revisionId": 15428603,
+    "revisionTimestamp": "2026-12-08T00:19:14Z",
+    "url": "https://oldschool.runescape.wiki/w/Revenants",
+    "license": "CC BY-SA 4.0",
+    "category": "REVENANTS"
+  },
+  {
+    "id": "wiki_revenants_drops",
+    "pageTitle": "Template:Revenants/Drops",
+    "pageId": 0,
+    "revisionId": 15434812,
+    "revisionTimestamp": "2026-12-15T00:00:00Z",
+    "url": "https://oldschool.runescape.wiki/w/Template:Revenants/Drops",
+    "license": "CC BY-SA 4.0",
+    "category": "REVENANTS"
+  },
+  {
+    "id": "wiki_revenant_caves",
+    "pageTitle": "Revenant Caves",
+    "pageId": 106797,
+    "revisionId": 15397220,
+    "revisionTimestamp": "2026-11-09T03:22:33Z",
+    "url": "https://oldschool.runescape.wiki/w/Revenant_Caves",
+    "license": "CC BY-SA 4.0",
+    "category": "REVENANTS"
+  },
+  {
+    "id": "wiki_ancient_artefacts",
+    "pageTitle": "Ancient artefacts",
+    "pageId": 112066,
+    "revisionId": 15419202,
+    "revisionTimestamp": "2026-11-29T19:08:53Z",
+    "url": "https://oldschool.runescape.wiki/w/Ancient_artefacts",
+    "license": "CC BY-SA 4.0",
+    "category": "REVENANTS"
+  },
+  {
+    "id": "wiki_wilderness_agility",
+    "pageTitle": "Wilderness Agility Course",
+    "pageId": 9428,
+    "revisionId": 15351989,
+    "revisionTimestamp": "2026-09-20T04:50:39Z",
+    "url": "https://oldschool.runescape.wiki/w/Wilderness_Agility_Course",
+    "license": "CC BY-SA 4.0",
+    "category": "WILDERNESS"
+  },
+  {
+    "id": "wiki_sailing",
+    "pageTitle": "Sailing",
+    "pageId": 381841,
+    "revisionId": 15424929,
+    "revisionTimestamp": "2026-12-06T02:59:19Z",
+    "url": "https://oldschool.runescape.wiki/w/Sailing",
+    "license": "CC BY-SA 4.0",
+    "category": "SAILING"
+  },
+  {
+    "id": "wiki_ironman_sailing",
+    "pageTitle": "Ironman Guide/Sailing",
+    "pageId": 632340,
+    "revisionId": 15383486,
+    "revisionTimestamp": "2026-10-27T02:22:24Z",
+    "url": "https://oldschool.runescape.wiki/w/Ironman_Guide/Sailing",
+    "license": "CC BY-SA 4.0",
+    "category": "SAILING"
+  },
+  {
+    "id": "wiki_shipwreck_salvaging",
+    "pageTitle": "Shipwreck salvaging",
+    "pageId": 613353,
+    "revisionId": 15428985,
+    "revisionTimestamp": "2026-12-08T08:00:29Z",
+    "url": "https://oldschool.runescape.wiki/w/Shipwreck_salvaging",
+    "license": "CC BY-SA 4.0",
+    "category": "SAILING"
+  }
+]

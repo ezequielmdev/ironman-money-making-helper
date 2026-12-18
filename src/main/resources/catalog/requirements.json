@@ -1,0 +1,760 @@
+[
+  {
+    "methodId": "stronghold_of_security",
+    "requiredSkills": {},
+    "recommendedSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "eclipse_red_wines",
+    "requiredSkills": {},
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Children of the Sun"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 20,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "collecting_ruby_rings",
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Magic": 55
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredUnlocks": [
+      "Crack the Clue III Step 1 (Robes of Ruin vault access)"
+    ],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "agility_pyramid",
+    "requiredSkills": {
+      "Agility": 30
+    },
+    "recommendedSkills": {
+      "Agility": 70
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "wealthy_citizens_varlamore",
+    "requiredSkills": {
+      "Thieving": 50
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Children of the Sun"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "ham_store_rooms",
+    "requiredSkills": {
+      "Thieving": 20
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Death to the Dorgeshuun"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "giants_foundry_early",
+    "requiredSkills": {
+      "Smithing": 30
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Sleeping Giants"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 50000,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "cutting_gems_shop",
+    "requiredSkills": {
+      "Crafting": 20
+    },
+    "recommendedSkills": {
+      "Crafting": 27
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 10000,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "lms_rune_arrows",
+    "requiredSkills": {
+      "Magic": 55
+    },
+    "recommendedSkills": {
+      "Runecraft": 44
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "blackjacking_thieving",
+    "requiredSkills": {
+      "Thieving": 45
+    },
+    "recommendedSkills": {
+      "Thieving": 65
+    },
+    "requiredQuests": [
+      "The Feud"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "ardougne_knights",
+    "requiredSkills": {
+      "Thieving": 55
+    },
+    "recommendedSkills": {
+      "Thieving": 95
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [
+      "ardougne_medium"
+    ],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "elemental_battlestaves",
+    "requiredSkills": {
+      "Crafting": 66,
+      "Magic": 66
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Desert Treasure I",
+      "Lunar Diplomacy"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 500000,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "hallowed_sepulchre_f3_4",
+    "requiredSkills": {
+      "Agility": 72
+    },
+    "recommendedSkills": {
+      "Agility": 77
+    },
+    "requiredQuests": [
+      "Sins of the Father"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "hallowed_sepulchre_f5",
+    "requiredSkills": {
+      "Agility": 92
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Sins of the Father"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "gargoyles_slayer",
+    "requiredSkills": {
+      "Slayer": 75
+    },
+    "recommendedSkills": {
+      "Strength": 75,
+      "Attack": 75
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "zeah_blood_runecrafting",
+    "requiredSkills": {
+      "Runecraft": 77,
+      "Agility": 73
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "The Feud",
+      "Rogue Trader"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "zmi_ourania_runecrafting",
+    "requiredSkills": {
+      "Magic": 71
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Lunar Diplomacy"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "guardians_of_the_rift",
+    "requiredSkills": {
+      "Runecraft": 27
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Temple of the Eye"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "three_tick_gem_mining",
+    "requiredSkills": {
+      "Mining": 40
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Shilo Village"
+    ],
+    "requiredDiaries": [
+      "karamja_medium"
+    ],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "amethyst_javelin_tips",
+    "requiredSkills": {
+      "Mining": 92,
+      "Crafting": 87,
+      "Magic": 55
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "blast_mine_runite_smithing",
+    "requiredSkills": {
+      "Mining": 75,
+      "Smithing": 89,
+      "Magic": 55
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "processing_adamantite_ore",
+    "requiredSkills": {
+      "Smithing": 70,
+      "Magic": 55
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 72000,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "processing_runite_ore",
+    "requiredSkills": {
+      "Smithing": 85,
+      "Magic": 55
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 100000,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "double_nature_runes_diary_cape",
+    "requiredSkills": {
+      "Runecraft": 91
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredUnlocks": [
+      "Achievement Diary Cape",
+      "Colossal pouch",
+      "Raiments of the Eye"
+    ],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "wilderness_agility_course",
+    "requiredSkills": {
+      "Agility": 52
+    },
+    "recommendedSkills": {
+      "Agility": 70
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 150000,
+    "uimViable": true,
+    "hcimSafe": false
+  },
+  {
+    "methodId": "zombie_pirates_wilderness",
+    "requiredSkills": {
+      "Prayer": 37
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [
+      "wilderness_medium"
+    ],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": false
+  },
+  {
+    "methodId": "green_dragons_wilderness",
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Attack": 60,
+      "Strength": 60,
+      "Crafting": 63
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": false
+  },
+  {
+    "methodId": "revenants_orks_mid",
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Ranged": 75,
+      "Agility": 65,
+      "Magic": 55
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 100000,
+    "uimViable": true,
+    "hcimSafe": false
+  },
+  {
+    "methodId": "revenants_knights_dragons_high",
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Ranged": 85,
+      "Defence": 75,
+      "Agility": 75
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 100000,
+    "uimViable": true,
+    "hcimSafe": false
+  },
+  {
+    "methodId": "wilderness_slayer_krystilia",
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Slayer": 50
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": false
+  },
+  {
+    "methodId": "wilderness_singles_bosses",
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Attack": 75,
+      "Strength": 80
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [
+      "wilderness_medium"
+    ],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 50000,
+    "uimViable": true,
+    "hcimSafe": false
+  },
+  {
+    "methodId": "sailing_salvaging_early",
+    "requiredSkills": {
+      "Sailing": 15
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Pandemonium"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 15000,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "sailing_salvaging_mid",
+    "requiredSkills": {
+      "Sailing": 53,
+      "Magic": 55
+    },
+    "recommendedSkills": {
+      "Construction": 42
+    },
+    "requiredQuests": [
+      "Pandemonium"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "sailing_salvaging_high",
+    "requiredSkills": {
+      "Sailing": 73,
+      "Magic": 55
+    },
+    "recommendedSkills": {
+      "Sailing": 87,
+      "Construction": 78
+    },
+    "requiredQuests": [
+      "Pandemonium"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "sailing_port_roberts_stalls",
+    "requiredSkills": {
+      "Sailing": 50,
+      "Thieving": 50
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Pandemonium"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "sailing_charred_island_runite",
+    "requiredSkills": {
+      "Sailing": 62,
+      "Mining": 85,
+      "Smithing": 85,
+      "Magic": 55
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Pandemonium"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "sailing_deep_sea_trawling",
+    "requiredSkills": {
+      "Sailing": 65,
+      "Fishing": 83,
+      "Construction": 61
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Pandemonium"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "sailing_grimstone_frost_dragons",
+    "requiredSkills": {
+      "Sailing": 87,
+      "Construction": 72
+    },
+    "recommendedSkills": {
+      "Attack": 85,
+      "Strength": 85,
+      "Ranged": 85
+    },
+    "requiredQuests": [
+      "Pandemonium",
+      "Making Friends with My Arm"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": false
+  },
+  {
+    "methodId": "corrupted_gauntlet",
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Ranged": 85,
+      "Magic": 85,
+      "Defence": 80
+    },
+    "requiredQuests": [
+      "Song of the Elves"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": false
+  },
+  {
+    "methodId": "vorkath_pvm",
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Attack": 85,
+      "Strength": 85,
+      "Ranged": 85
+    },
+    "requiredQuests": [
+      "Dragon Slayer II"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": false
+  },
+  {
+    "methodId": "alchemical_hydra",
+    "requiredSkills": {
+      "Slayer": 95
+    },
+    "recommendedSkills": {
+      "Ranged": 90,
+      "Attack": 90,
+      "Strength": 90
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": false
+  },
+  {
+    "methodId": "rune_dragons",
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Attack": 85,
+      "Strength": 85,
+      "Defence": 85
+    },
+    "requiredQuests": [
+      "Dragon Slayer II"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": false
+  },
+  {
+    "methodId": "zulrah_pvm",
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Magic": 80,
+      "Ranged": 80
+    },
+    "requiredQuests": [
+      "Regicide"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": false
+  },
+  {
+    "methodId": "phantom_muspah",
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Ranged": 85,
+      "Magic": 85
+    },
+    "requiredQuests": [
+      "Secrets of the North"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": false
+  },
+  {
+    "methodId": "raids_cox_toa",
+    "requiredSkills": {},
+    "recommendedSkills": {
+      "Attack": 85,
+      "Strength": 85,
+      "Ranged": 85,
+      "Magic": 85
+    },
+    "requiredQuests": [
+      "Beneath Cursed Sands"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 0,
+    "uimViable": true,
+    "hcimSafe": false
+  },
+  {
+    "methodId": "zaffs_daily_battlestaves",
+    "requiredSkills": {
+      "Crafting": 66,
+      "Magic": 55
+    },
+    "recommendedSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [
+      "varrock_medium"
+    ],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 210000,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "managing_miscellania",
+    "requiredSkills": {},
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Throne of Miscellania",
+      "Royal Trouble"
+    ],
+    "requiredDiaries": [],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 750000,
+    "uimViable": true,
+    "hcimSafe": true
+  },
+  {
+    "methodId": "raising_kittens_death_runes",
+    "requiredSkills": {},
+    "recommendedSkills": {},
+    "requiredQuests": [
+      "Gertrude's Cat"
+    ],
+    "requiredDiaries": [
+      "ardougne_easy"
+    ],
+    "requiredUnlocks": [],
+    "initialCapitalGp": 100,
+    "uimViable": true,
+    "hcimSafe": true
+  }
+]

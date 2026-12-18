@@ -1,0 +1,29 @@
+{
+  "catalogVersion": "2026.12.17",
+  "schemaVersion": "1.0.0",
+  "generatedAtUtc": "2026-12-17T23:59:00Z",
+  "primaryWikiRevisionId": 15427804,
+  "totalMethods": 48,
+  "totalItems": 91,
+  "totalShops": 9,
+  "totalRevenants": 11,
+  "totalSailingMethods": 12,
+  "totalWildernessMethods": 10,
+  "newMethodsCount": 0,
+  "updatedMethodsCount": 0,
+  "removedMethodsCount": 0,
+  "fileSha256": {
+    "methods.json": "7ddb6fed9f53a012aa80e023ba5791f5508e78bd5869987a50ee46fc2b1a8892",
+    "items.json": "f73f5099f78075198520c1ca2634a86c2bd1bcd725ded03bcfe60d32f6544cef",
+    "shops.json": "027e943904a6816792cb2c880c6b4095853c0c578df990d82d6860630394ff27",
+    "requirements.json": "8399d2249b06b27ff471d037787c192d223308af2a0ccf070dc4224f430ff762",
+    "drop-tables.json": "5d4ce9e3ab4641b0859bd262745236461a099af985a05b9a99a2575181efbecd",
+    "revenants.json": "3715b50bfea868ecf4f462391c553d95ef06195452f9d94e125a340d8fd6e479",
+    "sailing.json": "e6d9d8b83b8f23b8c5300426c7ef560ef50c10226c5a0a33f40b1d6a25f492ed",
+    "wilderness.json": "d2516a2d68140a9896079d9e01682fb846aca9f25912cde8ee086b5218fd446f",
+    "sources.json": "ed44a1b3bac01ce104cb9c69665ed177bd7b9337819cba0ead3347b5cb6d1b1d",
+    "protected-items.json": "16b3bb835df22c524ad4233988f698accc49156b822ef6f2a1cb60bae2e176c8"
+  },
+  "license": "OSRS Wiki derived data under CC BY-SA 4.0; plugin code under BSD 2-Clause",
+  "notes": "Verified against live December 2026 OSRS Wiki MediaWiki API and OSRS Wiki Item Mapping API."
+}

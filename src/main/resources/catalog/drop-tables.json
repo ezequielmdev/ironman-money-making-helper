@@ -1,0 +1,207 @@
+{
+  "revenantsFormula": {
+    "source": "Template:Revenants/Drops (rev 15434812)",
+    "rareRollDenominatorFormula": "A = floor(2200 / floor(sqrt(combatLevel)))",
+    "mediocreThresholdFormula": "B = 15 + floor(((combatLevel + 60)^2) / 200)",
+    "mediocreWeightTotal": 198,
+    "mediocreDrops": [
+      {
+        "itemId": 21817,
+        "name": "Bracelet of ethereum (uncharged)",
+        "avgQuantity": 1.0,
+        "weight": 30,
+        "conversionRoute": "HIGH_ALCHEMY"
+      },
+      {
+        "itemId": 1391,
+        "name": "Battlestaff",
+        "avgQuantity": 4.0,
+        "weight": 10,
+        "conversionRoute": "HIGH_ALCHEMY"
+      },
+      {
+        "itemId": 1163,
+        "name": "Rune full helm",
+        "avgQuantity": 2.0,
+        "weight": 4,
+        "conversionRoute": "HIGH_ALCHEMY"
+      },
+      {
+        "itemId": 1127,
+        "name": "Rune platebody",
+        "avgQuantity": 2.0,
+        "weight": 4,
+        "conversionRoute": "HIGH_ALCHEMY"
+      },
+      {
+        "itemId": 1079,
+        "name": "Rune platelegs",
+        "avgQuantity": 2.0,
+        "weight": 4,
+        "conversionRoute": "HIGH_ALCHEMY"
+      },
+      {
+        "itemId": 1201,
+        "name": "Rune kiteshield",
+        "avgQuantity": 2.0,
+        "weight": 4,
+        "conversionRoute": "HIGH_ALCHEMY"
+      },
+      {
+        "itemId": 1347,
+        "name": "Rune warhammer",
+        "avgQuantity": 2.0,
+        "weight": 4,
+        "conversionRoute": "HIGH_ALCHEMY"
+      },
+      {
+        "itemId": 4087,
+        "name": "Dragon platelegs",
+        "avgQuantity": 1.5,
+        "weight": 1,
+        "conversionRoute": "HIGH_ALCHEMY"
+      },
+      {
+        "itemId": 4585,
+        "name": "Dragon plateskirt",
+        "avgQuantity": 1.5,
+        "weight": 1,
+        "conversionRoute": "HIGH_ALCHEMY"
+      },
+      {
+        "itemId": 1215,
+        "name": "Dragon dagger",
+        "avgQuantity": 2.0,
+        "weight": 2,
+        "conversionRoute": "HIGH_ALCHEMY"
+      },
+      {
+        "itemId": 1305,
+        "name": "Dragon longsword",
+        "avgQuantity": 2.0,
+        "weight": 2,
+        "conversionRoute": "HIGH_ALCHEMY"
+      },
+      {
+        "itemId": 9193,
+        "name": "Dragonstone bolt tips",
+        "avgQuantity": 30.0,
+        "weight": 6,
+        "conversionRoute": "HIGH_ALCHEMY"
+      },
+      {
+        "itemId": 9194,
+        "name": "Onyx bolt tips",
+        "avgQuantity": 4.5,
+        "weight": 6,
+        "conversionRoute": "HIGH_ALCHEMY"
+      },
+      {
+        "itemId": 560,
+        "name": "Death rune",
+        "avgQuantity": 45.0,
+        "weight": 10,
+        "conversionRoute": "RESOURCE_ONLY"
+      },
+      {
+        "itemId": 565,
+        "name": "Blood rune",
+        "avgQuantity": 75.0,
+        "weight": 10,
+        "conversionRoute": "NPC_SHOP"
+      },
+      {
+        "itemId": 563,
+        "name": "Law rune",
+        "avgQuantity": 32.5,
+        "weight": 10,
+        "conversionRoute": "RESOURCE_ONLY"
+      },
+      {
+        "itemId": 453,
+        "name": "Coal",
+        "avgQuantity": 45.0,
+        "weight": 12,
+        "conversionRoute": "RESOURCE_ONLY"
+      },
+      {
+        "itemId": 2361,
+        "name": "Adamantite bar",
+        "avgQuantity": 5.0,
+        "weight": 12,
+        "conversionRoute": "RESOURCE_ONLY"
+      },
+      {
+        "itemId": 451,
+        "name": "Runite ore",
+        "avgQuantity": 3.0,
+        "weight": 8,
+        "conversionRoute": "RESOURCE_ONLY"
+      },
+      {
+        "itemId": 2363,
+        "name": "Runite bar",
+        "avgQuantity": 2.5,
+        "weight": 6,
+        "conversionRoute": "RESOURCE_ONLY"
+      },
+      {
+        "itemId": 1747,
+        "name": "Black dragonhide",
+        "avgQuantity": 4.0,
+        "weight": 8,
+        "conversionRoute": "RESOURCE_ONLY"
+      },
+      {
+        "itemId": 8782,
+        "name": "Mahogany plank",
+        "avgQuantity": 8.5,
+        "weight": 6,
+        "conversionRoute": "RESOURCE_ONLY"
+      },
+      {
+        "itemId": 1515,
+        "name": "Yew logs",
+        "avgQuantity": 30.0,
+        "weight": 8,
+        "conversionRoute": "RESOURCE_ONLY"
+      },
+      {
+        "itemId": 1513,
+        "name": "Magic logs",
+        "avgQuantity": 12.0,
+        "weight": 4,
+        "conversionRoute": "RESOURCE_ONLY"
+      },
+      {
+        "itemId": 1631,
+        "name": "Uncut dragonstone",
+        "avgQuantity": 3.5,
+        "weight": 2,
+        "conversionRoute": "RESOURCE_ONLY"
+      }
+    ]
+  },
+  "wildernessAgilityBrackets": [
+    {
+      "laps": "1-15",
+      "avgAlchGpPerLap": 14000,
+      "notes": "Below break-even; accumulate streak"
+    },
+    {
+      "laps": "16-30",
+      "avgAlchGpPerLap": 21000,
+      "notes": "Reaches 150k entry fee break-even around lap 20"
+    },
+    {
+      "laps": "31-60",
+      "avgAlchGpPerLap": 28000,
+      "notes": "Strong noted rune/adamant alchables"
+    },
+    {
+      "laps": "61+",
+      "avgAlchGpPerLap": 35000,
+      "notes": "Maximum dispenser bracket (~2M GP/hr at ~60+ laps/hr)"
+    }
+  ]
+}

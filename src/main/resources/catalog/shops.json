@@ -1,0 +1,230 @@
+[
+  {
+    "id": "moonrise_wines",
+    "name": "Moonrise Wines",
+    "ownerNpc": "Antonius",
+    "location": "Aldarin, Varlamore",
+    "shopType": "FIXED_PRICE",
+    "generalStore": false,
+    "buyMultiplierPermille": 700,
+    "deltaPermille": 0,
+    "minBuyMultiplierPermille": 700,
+    "fixedBuyPrices": {
+      "29415": 700
+    },
+    "acceptedItemIds": [
+      29415
+    ],
+    "baseStockByItemId": {
+      "29415": 10
+    },
+    "requiredSkills": {},
+    "requiredQuests": [
+      "Children of the Sun"
+    ],
+    "requiredDiaries": [],
+    "ironmanRules": "Fixed 700 GP per Eclipse red regardless of stock; no world hopping required.",
+    "notes": "Requires 20 coins to sail from Sunset Coast to Aldarin via Antonia.",
+    "sourceUrl": "https://oldschool.runescape.wiki/w/Moonrise_Wines"
+  },
+  {
+    "id": "alis_discount_wares_runes",
+    "name": "Ali's Discount Wares (Rune Shop)",
+    "ownerNpc": "Ali Morrisane",
+    "location": "Al Kharid",
+    "shopType": "RUNE_SHOP",
+    "generalStore": false,
+    "buyMultiplierPermille": 500,
+    "deltaPermille": 0,
+    "minBuyMultiplierPermille": 500,
+    "fixedBuyPrices": {
+      "565": 200,
+      "566": 150,
+      "561": 90,
+      "560": 90,
+      "563": 120,
+      "562": 45,
+      "564": 25
+    },
+    "acceptedItemIds": [
+      565,
+      566,
+      561,
+      560,
+      563,
+      562,
+      564
+    ],
+    "baseStockByItemId": {
+      "565": 100,
+      "566": 100,
+      "561": 100,
+      "560": 100,
+      "563": 100
+    },
+    "requiredSkills": {},
+    "requiredQuests": [
+      "The Feud",
+      "Rogue Trader"
+    ],
+    "requiredDiaries": [],
+    "ironmanRules": "Fixed 50% store value (delta = 0). Blood runes sell for 200 GP each and Soul runes for 150 GP each with zero price decay.",
+    "notes": "Complete the runes section of Rogue Trader miniquest to unlock.",
+    "sourceUrl": "https://oldschool.runescape.wiki/w/Ali%27s_Discount_Wares."
+  },
+  {
+    "id": "martin_thwait_rogues_den",
+    "name": "Martin Thwait's Lost and Found",
+    "ownerNpc": "Martin Thwait",
+    "location": "Rogues' Den (Burthorpe)",
+    "shopType": "GENERAL",
+    "generalStore": true,
+    "buyMultiplierPermille": 600,
+    "deltaPermille": 20,
+    "minBuyMultiplierPermille": 100,
+    "fixedBuyPrices": {},
+    "acceptedItemIds": [],
+    "baseStockByItemId": {},
+    "requiredSkills": {
+      "Agility": 50,
+      "Thieving": 50
+    },
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "ironmanRules": "Buys general tradeable items at High Alchemy price (60%) initially, dropping 2% per overstock item. Sell 5-10 per world for bulk low-alch items.",
+    "notes": "Also accessible with 99 Thieving alone (boosts do not work).",
+    "sourceUrl": "https://oldschool.runescape.wiki/w/Martin_Thwait%27s_Lost_and_Found"
+  },
+  {
+    "id": "karamja_general_store_gloves",
+    "name": "Karamja General Store (Karamja Gloves 1+)",
+    "ownerNpc": "Shop keeper",
+    "location": "East of Tai Bwo Wannai, Karamja",
+    "shopType": "GENERAL",
+    "generalStore": true,
+    "buyMultiplierPermille": 583,
+    "deltaPermille": 30,
+    "minBuyMultiplierPermille": 100,
+    "fixedBuyPrices": {},
+    "acceptedItemIds": [],
+    "baseStockByItemId": {},
+    "requiredSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [
+      "karamja_easy"
+    ],
+    "ironmanRules": "Wearing Karamja gloves 1+ boosts buy price to ~58.3% of store value (near High Alch), decaying ~3% per item stocked.",
+    "notes": "Strong early-game general store for noted bulk alchables before 50 Agility/Thieving.",
+    "sourceUrl": "https://oldschool.runescape.wiki/w/Karamja_General_Store"
+  },
+  {
+    "id": "void_knight_general_store",
+    "name": "Void Knight General Store",
+    "ownerNpc": "Squire",
+    "location": "Void Knights' Outpost (Pest Control)",
+    "shopType": "GENERAL",
+    "generalStore": true,
+    "buyMultiplierPermille": 550,
+    "deltaPermille": 10,
+    "minBuyMultiplierPermille": 100,
+    "fixedBuyPrices": {},
+    "acceptedItemIds": [],
+    "baseStockByItemId": {},
+    "requiredSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "ironmanRules": "Buys at 55% with low 1% price decay (delta=10), making it ideal for unloading larger batches per world.",
+    "notes": "Referenced directly by OSRS Wiki Ironman Money Making Guide for bulk selling.",
+    "sourceUrl": "https://oldschool.runescape.wiki/w/Void_Knight_General_Store"
+  },
+  {
+    "id": "bandit_duty_free",
+    "name": "Bandit Duty Free (Wilderness)",
+    "ownerNpc": "Noterazzo",
+    "location": "Bandit Camp (Level 22 Wilderness)",
+    "shopType": "GENERAL",
+    "generalStore": true,
+    "buyMultiplierPermille": 600,
+    "deltaPermille": 30,
+    "minBuyMultiplierPermille": 100,
+    "fixedBuyPrices": {},
+    "acceptedItemIds": [],
+    "baseStockByItemId": {},
+    "requiredSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "ironmanRules": "Buys at High Alchemy price (60%) with zero skill requirements, but located in Level 22 Wilderness (PvP risk).",
+    "notes": "Avoid on Hardcore Ironman; Martin Thwait is strictly safer.",
+    "sourceUrl": "https://oldschool.runescape.wiki/w/Bandit_Duty_Free"
+  },
+  {
+    "id": "grums_gold_exchange",
+    "name": "Grum's Gold Exchange",
+    "ownerNpc": "Grum",
+    "location": "Port Sarim",
+    "shopType": "SPECIALIZED",
+    "generalStore": false,
+    "buyMultiplierPermille": 700,
+    "deltaPermille": 20,
+    "minBuyMultiplierPermille": 100,
+    "fixedBuyPrices": {},
+    "acceptedItemIds": [
+      1641
+    ],
+    "baseStockByItemId": {
+      "1641": 0
+    },
+    "requiredSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "ironmanRules": "Specializes in jewellery; buys Ruby rings at high initial multiplier before decaying with stock.",
+    "notes": "Recommended early option for Ruby rings prior to 55 Magic High Alchemy.",
+    "sourceUrl": "https://oldschool.runescape.wiki/w/Grum%27s_Gold_Exchange"
+  },
+  {
+    "id": "brians_archery_supplies",
+    "name": "Brian's Archery Supplies",
+    "ownerNpc": "Brian",
+    "location": "Rimmington",
+    "shopType": "SPECIALIZED",
+    "generalStore": false,
+    "buyMultiplierPermille": 650,
+    "deltaPermille": 10,
+    "minBuyMultiplierPermille": 100,
+    "fixedBuyPrices": {},
+    "acceptedItemIds": [
+      890,
+      892
+    ],
+    "baseStockByItemId": {
+      "890": 0,
+      "892": 0
+    },
+    "requiredSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "ironmanRules": "Sell ~50 Adamant arrows per world (from LMS points) for skillers avoiding Magic XP.",
+    "notes": "Documented in OSRS Wiki Ironman Money Making Guide.",
+    "sourceUrl": "https://oldschool.runescape.wiki/w/Brian%27s_Archery_Supplies"
+  },
+  {
+    "id": "standard_general_store",
+    "name": "Standard General Store (Baseline)",
+    "ownerNpc": "Shop keeper",
+    "location": "Lumbridge / Varrock / Falador",
+    "shopType": "GENERAL",
+    "generalStore": true,
+    "buyMultiplierPermille": 400,
+    "deltaPermille": 30,
+    "minBuyMultiplierPermille": 100,
+    "fixedBuyPrices": {},
+    "acceptedItemIds": [],
+    "baseStockByItemId": {},
+    "requiredSkills": {},
+    "requiredQuests": [],
+    "requiredDiaries": [],
+    "ironmanRules": "Buys at Low Alchemy price (40%). Almost always inferior to High Alchemy (60%) or Martin Thwait (60%).",
+    "notes": "Used as baseline comparison in NPC Shop Intelligence.",
+    "sourceUrl": "https://oldschool.runescape.wiki/w/Shop"
+  }
+]

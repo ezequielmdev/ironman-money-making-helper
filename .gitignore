@@ -1,0 +1,13 @@
+.gradle/
+build/
+out/
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+*.class
+*.tmp
+.vscode/
+__pycache__/
+*.pyc

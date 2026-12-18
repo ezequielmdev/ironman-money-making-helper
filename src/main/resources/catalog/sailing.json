@@ -1,0 +1,479 @@
+[
+  {
+    "id": "sailing_small_shipwreck",
+    "methodId": "sailing_salvaging_early",
+    "name": "Small Shipwreck Salvaging",
+    "activityType": "SHIPWRECK_SALVAGING",
+    "requiredSailingLevel": 15,
+    "recommendedConstructionLevel": 1,
+    "boatTierRequired": "Raft or Skiff",
+    "shipUpgradesRequired": [
+      "Bronze salvaging hook"
+    ],
+    "recommendedFacilities": [
+      "Cargo hold"
+    ],
+    "oceanRegions": [
+      "Port Sarim / Varlamore Coast"
+    ],
+    "salvagingXpPerAction": 10.0,
+    "sortingXpPerAction": 5.5,
+    "averageSpotDuration": "1 minute",
+    "directGpPerHour": 5000,
+    "highAlchGpPerHour": 10000,
+    "resourceValuePerHour": 35000,
+    "upkeepCostPerHour": 1000,
+    "profitableAlchingTier": false,
+    "notableDrops": [
+      "Rusty locket",
+      "Boat bottle (empty)",
+      "Sawmill coupons (regular/oak)",
+      "Beginner clue scrolls"
+    ],
+    "usefulGear": [
+      "Plank sack",
+      "Log basket"
+    ],
+    "notes": "Primarily early AFK Sailing XP and sawmill coupon resource savings.",
+    "wikiUrl": "https://oldschool.runescape.wiki/w/Shipwreck_salvaging"
+  },
+  {
+    "id": "sailing_fishermans_shipwreck",
+    "methodId": "sailing_salvaging_early",
+    "name": "Fisherman's Shipwreck Salvaging",
+    "activityType": "SHIPWRECK_SALVAGING",
+    "requiredSailingLevel": 26,
+    "recommendedConstructionLevel": 18,
+    "boatTierRequired": "Skiff",
+    "shipUpgradesRequired": [
+      "Iron/Steel salvaging hook"
+    ],
+    "recommendedFacilities": [
+      "Cargo hold"
+    ],
+    "oceanRegions": [
+      "Karamja / Catherby Waters"
+    ],
+    "salvagingXpPerAction": 17.0,
+    "sortingXpPerAction": 9.0,
+    "averageSpotDuration": "3 minutes",
+    "directGpPerHour": 8000,
+    "highAlchGpPerHour": 18000,
+    "resourceValuePerHour": 50000,
+    "upkeepCostPerHour": 1500,
+    "profitableAlchingTier": false,
+    "notableDrops": [
+      "Mouldy block",
+      "Boat bottle (empty)",
+      "Sawmill coupons",
+      "Easy clue scrolls"
+    ],
+    "usefulGear": [
+      "Tackle box",
+      "Fish barrel",
+      "Plank sack"
+    ],
+    "notes": "Good early Sailing AFK training + fish/plank supplies.",
+    "wikiUrl": "https://oldschool.runescape.wiki/w/Shipwreck_salvaging"
+  },
+  {
+    "id": "sailing_barracuda_shipwreck",
+    "methodId": "sailing_salvaging_early",
+    "name": "Barracuda Shipwreck Salvaging",
+    "activityType": "SHIPWRECK_SALVAGING",
+    "requiredSailingLevel": 35,
+    "recommendedConstructionLevel": 25,
+    "boatTierRequired": "Skiff",
+    "shipUpgradesRequired": [
+      "Oak mast and linen sails (for Storm Tempor spots)",
+      "Steel/Mithril salvaging hook"
+    ],
+    "recommendedFacilities": [
+      "Cargo hold"
+    ],
+    "oceanRegions": [
+      "Storm Tempor / Mid-Sea"
+    ],
+    "salvagingXpPerAction": 31.0,
+    "sortingXpPerAction": 15.5,
+    "averageSpotDuration": "3 minutes",
+    "directGpPerHour": 12000,
+    "highAlchGpPerHour": 35000,
+    "resourceValuePerHour": 75000,
+    "upkeepCostPerHour": 2500,
+    "profitableAlchingTier": false,
+    "notableDrops": [
+      "Sailors' amulet (inert)",
+      "Dull knife",
+      "Hemp & Flax seeds",
+      "Raw swordfish/sharks",
+      "Medium clue scrolls"
+    ],
+    "usefulGear": [
+      "Seed box",
+      "Fish barrel"
+    ],
+    "notes": "Unlocks the hugely useful Sailors' amulet teleport.",
+    "wikiUrl": "https://oldschool.runescape.wiki/w/Shipwreck_salvaging"
+  },
+  {
+    "id": "sailing_large_shipwreck",
+    "methodId": "sailing_salvaging_mid",
+    "name": "Large Shipwreck Salvaging",
+    "activityType": "SHIPWRECK_SALVAGING",
+    "requiredSailingLevel": 53,
+    "recommendedConstructionLevel": 34,
+    "boatTierRequired": "Sloop (2 hooks + 1-2 crewmates)",
+    "shipUpgradesRequired": [
+      "Mithril/Adamant salvaging hook"
+    ],
+    "recommendedFacilities": [
+      "On-boat Salvaging station (42 Sailing, 34 Con)",
+      "Large Cargo hold"
+    ],
+    "oceanRegions": [
+      "Open Ocean Hotspots"
+    ],
+    "salvagingXpPerAction": 48.0,
+    "sortingXpPerAction": 24.0,
+    "averageSpotDuration": "3 minutes",
+    "directGpPerHour": 20000,
+    "highAlchGpPerHour": 95000,
+    "resourceValuePerHour": 85000,
+    "upkeepCostPerHour": 10000,
+    "profitableAlchingTier": true,
+    "notableDrops": [
+      "Facility bottle (empty) [HA 34,615]",
+      "Broken compass",
+      "Camphor/Cotton/Hemp seeds",
+      "Sapphire rings"
+    ],
+    "usefulGear": [
+      "Rune pouch (High Alch)",
+      "Seed box",
+      "Gem sack"
+    ],
+    "notes": "First profitable Ironman High Alchemy salvaging tier per OSRS Wiki Ironman Guide/Sailing.",
+    "wikiUrl": "https://oldschool.runescape.wiki/w/Shipwreck_salvaging"
+  },
+  {
+    "id": "sailing_pirate_shipwreck",
+    "methodId": "sailing_salvaging_mid",
+    "name": "Pirate Shipwreck Salvaging",
+    "activityType": "SHIPWRECK_SALVAGING",
+    "requiredSailingLevel": 64,
+    "recommendedConstructionLevel": 52,
+    "boatTierRequired": "Sloop (2 hooks + 2 crewmates)",
+    "shipUpgradesRequired": [
+      "Adamant salvaging hook"
+    ],
+    "recommendedFacilities": [
+      "On-boat Salvaging station",
+      "Cargo hold"
+    ],
+    "oceanRegions": [
+      "Pirate Sea Zones"
+    ],
+    "salvagingXpPerAction": 76.0,
+    "sortingXpPerAction": 31.5,
+    "averageSpotDuration": "3 minutes",
+    "directGpPerHour": 30000,
+    "highAlchGpPerHour": 135000,
+    "resourceValuePerHour": 110000,
+    "upkeepCostPerHour": 15000,
+    "profitableAlchingTier": true,
+    "notableDrops": [
+      "Facility bottle (empty) [HA 34,615]",
+      "Rusty coin",
+      "Dragon cannonballs"
+    ],
+    "usefulGear": [
+      "Rune pouch (High Alch)",
+      "Gem sack",
+      "Chisel"
+    ],
+    "notes": "Steady AFK alchables + early Dragon cannonball stock.",
+    "wikiUrl": "https://oldschool.runescape.wiki/w/Shipwreck_salvaging"
+  },
+  {
+    "id": "sailing_mercenary_shipwreck",
+    "methodId": "sailing_salvaging_high",
+    "name": "Mercenary Shipwreck Salvaging",
+    "activityType": "SHIPWRECK_SALVAGING",
+    "requiredSailingLevel": 73,
+    "recommendedConstructionLevel": 59,
+    "boatTierRequired": "Sloop (2 hooks + Cabin Boy Jenkins / Jobless Jim)",
+    "shipUpgradesRequired": [
+      "Adamant helm (tangled kelp resistance)",
+      "Rune salvaging hook (74)"
+    ],
+    "recommendedFacilities": [
+      "Salvaging station",
+      "Crystal extractor (72+)",
+      "Keg of whirlpool surprise (+2 invisible Sailing)"
+    ],
+    "oceanRegions": [
+      "Tangled Kelp Waters"
+    ],
+    "salvagingXpPerAction": 138.0,
+    "sortingXpPerAction": 63.5,
+    "averageSpotDuration": "3:15 min",
+    "directGpPerHour": 35000,
+    "highAlchGpPerHour": 210000,
+    "resourceValuePerHour": 140000,
+    "upkeepCostPerHour": 20000,
+    "profitableAlchingTier": true,
+    "notableDrops": [
+      "Facility bottle (empty)",
+      "Broken sextant",
+      "Camphor/Ironwood seeds",
+      "Dragon cannonballs",
+      "Salvor's paint",
+      "Hard clue scrolls"
+    ],
+    "usefulGear": [
+      "Rune pouch (High Alch)",
+      "Seed box",
+      "Log basket"
+    ],
+    "notes": "Wiki Ironman Guide/Sailing notes double alch profit starting at 73 Sailing.",
+    "wikiUrl": "https://oldschool.runescape.wiki/w/Shipwreck_salvaging"
+  },
+  {
+    "id": "sailing_fremennik_shipwreck",
+    "methodId": "sailing_salvaging_high",
+    "name": "Fremennik Shipwreck Salvaging",
+    "activityType": "SHIPWRECK_SALVAGING",
+    "requiredSailingLevel": 80,
+    "recommendedConstructionLevel": 72,
+    "boatTierRequired": "Sloop (Eternal brazier for Northern Ocean)",
+    "shipUpgradesRequired": [
+      "Eternal brazier (78 Sailing, 72 Con)",
+      "Rune/Dragon salvaging hook"
+    ],
+    "recommendedFacilities": [
+      "Salvaging station",
+      "Crystal extractor",
+      "Whirlpool surprise"
+    ],
+    "oceanRegions": [
+      "Northern Ocean"
+    ],
+    "salvagingXpPerAction": 162.0,
+    "sortingXpPerAction": 75.0,
+    "averageSpotDuration": "3:40 min",
+    "directGpPerHour": 40000,
+    "highAlchGpPerHour": 245000,
+    "resourceValuePerHour": 165000,
+    "upkeepCostPerHour": 22000,
+    "profitableAlchingTier": true,
+    "notableDrops": [
+      "Facility bottle (empty)",
+      "Smashed mirror",
+      "Ironwood & Rosewood seeds",
+      "Ensouled troll heads"
+    ],
+    "usefulGear": [
+      "Rune pouch (High Alch)",
+      "Seed box",
+      "Soul bearer"
+    ],
+    "notes": "High AFK Sailing XP + strong Ironman alchables and Rosewood seeds.",
+    "wikiUrl": "https://oldschool.runescape.wiki/w/Shipwreck_salvaging"
+  },
+  {
+    "id": "sailing_merchant_shipwreck",
+    "methodId": "sailing_salvaging_high",
+    "name": "Merchant Shipwreck Salvaging (Opulent)",
+    "activityType": "SHIPWRECK_SALVAGING",
+    "requiredSailingLevel": 87,
+    "recommendedConstructionLevel": 78,
+    "boatTierRequired": "Sloop (2x Dragon salvaging hooks + Cabin Boy Jenkins & Jolly Jim)",
+    "shipUpgradesRequired": [
+      "Dragon salvaging hooks (86 Sailing, 78 Con)",
+      "Camphor/Rosewood cargo hold"
+    ],
+    "recommendedFacilities": [
+      "Salvaging station",
+      "Crystal extractor",
+      "Horizon's lure",
+      "Whirlpool surprise"
+    ],
+    "oceanRegions": [
+      "High-Sea Merchant Routes"
+    ],
+    "salvagingXpPerAction": 200.0,
+    "sortingXpPerAction": 95.0,
+    "averageSpotDuration": "4 minutes",
+    "directGpPerHour": 50000,
+    "highAlchGpPerHour": 295000,
+    "resourceValuePerHour": 220000,
+    "upkeepCostPerHour": 25000,
+    "profitableAlchingTier": true,
+    "notableDrops": [
+      "Facility bottle (empty) [HA 34,615]",
+      "Ironwood repair kit [HA 2,400]",
+      "Dragon cannon barrel",
+      "Dragon nails",
+      "Dragon cannonballs",
+      "Mouldy doll",
+      "Gems & Herbs"
+    ],
+    "usefulGear": [
+      "Rune pouch (High Alch)",
+      "Silklined herb sack",
+      "Seed box",
+      "Jeweller's chisel",
+      "Ring of wealth"
+    ],
+    "notes": "Top AFK Sailing money maker & endgame boat material source.",
+    "wikiUrl": "https://oldschool.runescape.wiki/w/Shipwreck_salvaging"
+  },
+  {
+    "id": "sailing_port_roberts_thieving",
+    "methodId": "sailing_port_roberts_stalls",
+    "name": "Port Roberts Stall Thieving",
+    "activityType": "PORT_THIEVING",
+    "requiredSailingLevel": 50,
+    "recommendedConstructionLevel": 30,
+    "boatTierRequired": "Skiff / Sloop",
+    "shipUpgradesRequired": [
+      "Access to Port Roberts"
+    ],
+    "recommendedFacilities": [],
+    "oceanRegions": [
+      "Port Roberts"
+    ],
+    "salvagingXpPerAction": 0.0,
+    "sortingXpPerAction": 0.0,
+    "averageSpotDuration": "Continuous",
+    "directGpPerHour": 15000,
+    "highAlchGpPerHour": 140000,
+    "resourceValuePerHour": 120000,
+    "upkeepCostPerHour": 5000,
+    "profitableAlchingTier": true,
+    "notableDrops": [
+      "Gems",
+      "Ores",
+      "Cannonballs"
+    ],
+    "usefulGear": [
+      "Gem bag",
+      "Rogue equipment"
+    ],
+    "notes": "20k-250k Thieving XP/hr alongside gems, ores, and cannonballs (Ironman Guide/Sailing).",
+    "wikiUrl": "https://oldschool.runescape.wiki/w/Ironman_Guide/Sailing"
+  },
+  {
+    "id": "sailing_charred_island_runite",
+    "methodId": "sailing_charred_island_runite",
+    "name": "Charred Island Runite Mining + Smithing",
+    "activityType": "ISLAND_SKILLING",
+    "requiredSailingLevel": 62,
+    "recommendedConstructionLevel": 50,
+    "boatTierRequired": "Sloop",
+    "shipUpgradesRequired": [
+      "Charred Island navigation"
+    ],
+    "recommendedFacilities": [
+      "Teleport focus / Greater teleport focus"
+    ],
+    "oceanRegions": [
+      "Charred Island"
+    ],
+    "salvagingXpPerAction": 0.0,
+    "sortingXpPerAction": 0.0,
+    "averageSpotDuration": "4 Runite rocks (~150 ores/hr)",
+    "directGpPerHour": 0,
+    "highAlchGpPerHour": 1350000,
+    "resourceValuePerHour": 250000,
+    "upkeepCostPerHour": 120000,
+    "profitableAlchingTier": true,
+    "notableDrops": [
+      "~150 Runite ore/hr -> Rune shortswords (HA 12,480 GP each)"
+    ],
+    "usefulGear": [
+      "Dragon/Crystal pickaxe",
+      "Celestial ring",
+      "Varrock armour 4",
+      "Expert mining gloves"
+    ],
+    "notes": "4 Runite rock spots (~150 ore/hr). Sustainable end-to-end GP/hr includes smelting + smithing + alching time.",
+    "wikiUrl": "https://oldschool.runescape.wiki/w/Ironman_Guide/Sailing"
+  },
+  {
+    "id": "sailing_deep_sea_trawling",
+    "methodId": "sailing_deep_sea_trawling",
+    "name": "Deep Sea Trawling (Halibut & Marlin)",
+    "activityType": "TRAWLING",
+    "requiredSailingLevel": 65,
+    "recommendedConstructionLevel": 61,
+    "boatTierRequired": "Sloop with Trawling net",
+    "shipUpgradesRequired": [
+      "Upgraded Trawling net"
+    ],
+    "recommendedFacilities": [
+      "Large Cargo hold"
+    ],
+    "oceanRegions": [
+      "Deep Ocean Fishing Grounds"
+    ],
+    "salvagingXpPerAction": 0.0,
+    "sortingXpPerAction": 0.0,
+    "averageSpotDuration": "Continuous",
+    "directGpPerHour": 0,
+    "highAlchGpPerHour": 15000,
+    "resourceValuePerHour": 450000,
+    "upkeepCostPerHour": 15000,
+    "profitableAlchingTier": false,
+    "notableDrops": [
+      "Raw Halibut (83 Fish / 65 Sailing)",
+      "Raw Marlin (91 Fish / 78 Sailing)"
+    ],
+    "usefulGear": [
+      "Fish barrel",
+      "Angler's outfit"
+    ],
+    "notes": "IMPORTANT FOR IRONMEN: Main-account guides quote ~1.5M GE GP/hr, but for Ironmen Halibut & Marlin are top-tier PvM food (resource savings), NOT spendable liquid GP.",
+    "wikiUrl": "https://oldschool.runescape.wiki/w/Ironman_Guide/Sailing"
+  },
+  {
+    "id": "sailing_grimstone_frost_dragons",
+    "methodId": "sailing_grimstone_frost_dragons",
+    "name": "Grimstone Island Frost Dragons",
+    "activityType": "MARITIME_PVM",
+    "requiredSailingLevel": 87,
+    "recommendedConstructionLevel": 72,
+    "boatTierRequired": "Sloop (Eternal brazier)",
+    "shipUpgradesRequired": [
+      "Eternal brazier (Northern Ocean)"
+    ],
+    "recommendedFacilities": [
+      "Greater teleport focus"
+    ],
+    "oceanRegions": [
+      "Grimstone Island (Northern Ocean)"
+    ],
+    "salvagingXpPerAction": 0.0,
+    "sortingXpPerAction": 0.0,
+    "averageSpotDuration": "Continuous",
+    "directGpPerHour": 60000,
+    "highAlchGpPerHour": 580000,
+    "resourceValuePerHour": 420000,
+    "upkeepCostPerHour": 70000,
+    "profitableAlchingTier": true,
+    "notableDrops": [
+      "High-tier Prayer bones",
+      "Alchable equipment",
+      "Boat upgrade materials",
+      "Double-speed cannonball furnace unlock"
+    ],
+    "usefulGear": [
+      "Dragon hunter lance / crossbow",
+      "Antifire potions",
+      "Rune pouch (High Alch)"
+    ],
+    "notes": "Endgame Sailing PvM island offering strong alchables, Prayer XP, and boat upgrades.",
+    "wikiUrl": "https://oldschool.runescape.wiki/w/Ironman_Guide/Sailing"
+  }
+]

@@ -1,0 +1,38 @@
+name: Validate Catalog Data
+
+on:
+  pull_request:
+    paths:
+      - 'src/main/resources/catalog/**'
+      - 'schemas/**'
+      - 'tools/wiki-sync/**'
+  push:
+    branches: [main]
+    paths:
+      - 'src/main/resources/catalog/**'
+      - 'schemas/**'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run Python catalog & SHA-256 validator
+        run: python3 tools/wiki-sync/validate_catalog.py src/main/resources/catalog
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+          cache: 'gradle'
+
+      - name: Run Java catalog validation tests
+        run: ./gradlew test --tests '*CatalogAndValidationTest*' --no-daemon

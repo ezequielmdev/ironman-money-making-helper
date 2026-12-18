@@ -1,0 +1,31 @@
+name: Source Health & Structure Monitor
+
+on:
+  schedule:
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  monitor-sources:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Dry-run OSRS Wiki revision & structure check
+        run: |
+          python3 tools/wiki-sync/wiki_sync.py \
+            --catalog-dir src/main/resources/catalog \
+            --report build/source-monitor-report.md
+
+      - name: Upload source monitor report
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-monitor-report
+          path: build/source-monitor-report.md

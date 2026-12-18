@@ -1,0 +1,360 @@
+[
+  {
+    "itemId": 25859,
+    "itemName": "Enhanced crystal weapon seed",
+    "severity": "CRITICAL",
+    "defaultMinimumReserve": 2,
+    "reasons": [
+      "PVM",
+      "UPGRADE"
+    ],
+    "warningMessage": "Endgame Bowfa / Blade of Saeldor seed \u2014 NEVER alch or sell!",
+    "uniqueOrHardToReplace": true
+  },
+  {
+    "itemId": 23956,
+    "itemName": "Crystal armour seed",
+    "severity": "CRITICAL",
+    "defaultMinimumReserve": 6,
+    "reasons": [
+      "PVM",
+      "UPGRADE"
+    ],
+    "warningMessage": "Required for full Crystal armour set (6 seeds).",
+    "uniqueOrHardToReplace": true
+  },
+  {
+    "itemId": 22547,
+    "itemName": "Craw's bow (u)",
+    "severity": "CRITICAL",
+    "defaultMinimumReserve": 1,
+    "reasons": [
+      "PVM",
+      "UPGRADE"
+    ],
+    "warningMessage": "Rare Wilderness weapon upgrade (Webweaver bow) \u2014 never convert.",
+    "uniqueOrHardToReplace": true
+  },
+  {
+    "itemId": 22552,
+    "itemName": "Thammaron's sceptre (u)",
+    "severity": "CRITICAL",
+    "defaultMinimumReserve": 1,
+    "reasons": [
+      "PVM",
+      "UPGRADE"
+    ],
+    "warningMessage": "Rare Wilderness weapon upgrade (Accursed sceptre) \u2014 never convert.",
+    "uniqueOrHardToReplace": true
+  },
+  {
+    "itemId": 22542,
+    "itemName": "Viggora's chainmace (u)",
+    "severity": "CRITICAL",
+    "defaultMinimumReserve": 1,
+    "reasons": [
+      "PVM",
+      "UPGRADE"
+    ],
+    "warningMessage": "Rare Wilderness weapon upgrade (Ursine chainmace) \u2014 never convert.",
+    "uniqueOrHardToReplace": true
+  },
+  {
+    "itemId": 22557,
+    "itemName": "Amulet of avarice",
+    "severity": "CRITICAL",
+    "defaultMinimumReserve": 1,
+    "reasons": [
+      "PVM",
+      "UPGRADE"
+    ],
+    "warningMessage": "Notes all Revenant Caves drops; keep at least 1.",
+    "uniqueOrHardToReplace": true
+  },
+  {
+    "itemId": 21804,
+    "itemName": "Ancient crystal",
+    "severity": "HIGH",
+    "defaultMinimumReserve": 4,
+    "reasons": [
+      "CONSTRUCTION",
+      "UPGRADE"
+    ],
+    "warningMessage": "4 Ancient crystals are required to build a POH Wilderness Obelisk.",
+    "uniqueOrHardToReplace": true
+  },
+  {
+    "itemId": 32115,
+    "itemName": "Dragon cannon barrel",
+    "severity": "CRITICAL",
+    "defaultMinimumReserve": 2,
+    "reasons": [
+      "SAILING",
+      "UPGRADE"
+    ],
+    "warningMessage": "Rare Sailing Merchant shipwreck upgrade \u2014 keep for endgame boat.",
+    "uniqueOrHardToReplace": true
+  },
+  {
+    "itemId": 31406,
+    "itemName": "Dragon nails",
+    "severity": "HIGH",
+    "defaultMinimumReserve": 500,
+    "reasons": [
+      "SAILING",
+      "CONSTRUCTION"
+    ],
+    "warningMessage": "Scarce Sailing endgame shipbuilding nails; reserve before liquidating.",
+    "uniqueOrHardToReplace": true
+  },
+  {
+    "itemId": 31916,
+    "itemName": "Dragon cannonball",
+    "severity": "HIGH",
+    "defaultMinimumReserve": 500,
+    "reasons": [
+      "SAILING",
+      "PVM"
+    ],
+    "warningMessage": "High-tier Sailing maritime combat ammunition.",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 451,
+    "itemName": "Runite ore",
+    "severity": "HIGH",
+    "defaultMinimumReserve": 200,
+    "reasons": [
+      "SMITHING",
+      "PVM"
+    ],
+    "warningMessage": "Reserve Runite ore/bars for Toxic Blowpipe Rune darts & Sailing upgrades.",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 2363,
+    "itemName": "Runite bar",
+    "severity": "HIGH",
+    "defaultMinimumReserve": 200,
+    "reasons": [
+      "SMITHING",
+      "PVM",
+      "SAILING"
+    ],
+    "warningMessage": "Reserve for Rune darts and Sailing Eternal brazier (6 bars).",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 449,
+    "itemName": "Adamantite ore",
+    "severity": "MEDIUM",
+    "defaultMinimumReserve": 150,
+    "reasons": [
+      "SMITHING",
+      "SAILING"
+    ],
+    "warningMessage": "Needed for Adamant keel (50 bars), Ruby/Diamond bolts, and Giants' Foundry.",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 2361,
+    "itemName": "Adamantite bar",
+    "severity": "MEDIUM",
+    "defaultMinimumReserve": 150,
+    "reasons": [
+      "SMITHING",
+      "SAILING"
+    ],
+    "warningMessage": "Reserve for Sailing Adamant keel/nails and bolt smithing.",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 453,
+    "itemName": "Coal",
+    "severity": "MEDIUM",
+    "defaultMinimumReserve": 1000,
+    "reasons": [
+      "SMITHING"
+    ],
+    "warningMessage": "Core Blast Furnace smelting fuel.",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 444,
+    "itemName": "Gold ore",
+    "severity": "MEDIUM",
+    "defaultMinimumReserve": 500,
+    "reasons": [
+      "SMITHING",
+      "CRAFTING"
+    ],
+    "warningMessage": "Best Smithing XP with Goldsmith gauntlets.",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 8782,
+    "itemName": "Mahogany plank",
+    "severity": "HIGH",
+    "defaultMinimumReserve": 500,
+    "reasons": [
+      "CONSTRUCTION",
+      "SAILING"
+    ],
+    "warningMessage": "Valuable for POH Construction & Sailing ship hulls/facilities.",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 536,
+    "itemName": "Dragon bones",
+    "severity": "HIGH",
+    "defaultMinimumReserve": 300,
+    "reasons": [
+      "PVM",
+      "QUEST"
+    ],
+    "warningMessage": "Keep for 70+ Prayer (Piety) at Chaos Altar / Gilded Altar.",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 1513,
+    "itemName": "Magic logs",
+    "severity": "HIGH",
+    "defaultMinimumReserve": 20,
+    "reasons": [
+      "QUEST",
+      "DIARY"
+    ],
+    "warningMessage": "12 Magic logs required for Desert Treasure I + quests/diaries.",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 9194,
+    "itemName": "Onyx bolt tips",
+    "severity": "HIGH",
+    "defaultMinimumReserve": 0,
+    "reasons": [
+      "CRAFTING",
+      "PVM"
+    ],
+    "warningMessage": "Do NOT alch raw tips (600 GP)! Fletch onto Runite bolts & enchant into Onyx bolts (e) for 9,000 GP HA!",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 565,
+    "itemName": "Blood rune",
+    "severity": "MEDIUM",
+    "defaultMinimumReserve": 5000,
+    "reasons": [
+      "PVM"
+    ],
+    "warningMessage": "Reserve for Bursting/Barraging, Thralls, and late-game Sang/Scythe upkeep before selling surplus to Ali.",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 563,
+    "itemName": "Law rune",
+    "severity": "MEDIUM",
+    "defaultMinimumReserve": 1000,
+    "reasons": [
+      "QUEST",
+      "PVM"
+    ],
+    "warningMessage": "Essential teleport rune; avoid selling.",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 561,
+    "itemName": "Nature rune",
+    "severity": "MEDIUM",
+    "defaultMinimumReserve": 1000,
+    "reasons": [
+      "PVM",
+      "CRAFTING"
+    ],
+    "warningMessage": "Needed for High Alchemy and Superglass Make.",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 1149,
+    "itemName": "Dragon med helm",
+    "severity": "MEDIUM",
+    "defaultMinimumReserve": 1,
+    "reasons": [
+      "CLUE"
+    ],
+    "warningMessage": "Keep 1 for Elite Clue STASH unit before alching duplicates.",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 1215,
+    "itemName": "Dragon dagger",
+    "severity": "MEDIUM",
+    "defaultMinimumReserve": 1,
+    "reasons": [
+      "PVM",
+      "CLUE"
+    ],
+    "warningMessage": "Keep 1 for special attacks and clue steps.",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 4087,
+    "itemName": "Dragon platelegs",
+    "severity": "MEDIUM",
+    "defaultMinimumReserve": 1,
+    "reasons": [
+      "PVM",
+      "CLUE"
+    ],
+    "warningMessage": "Keep 1 pair before alching duplicates (HA 162,000 GP).",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 1621,
+    "itemName": "Uncut emerald",
+    "severity": "MEDIUM",
+    "defaultMinimumReserve": 100,
+    "reasons": [
+      "CRAFTING",
+      "QUEST"
+    ],
+    "warningMessage": "Keep reserve for Rings of dueling.",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 1623,
+    "itemName": "Uncut sapphire",
+    "severity": "MEDIUM",
+    "defaultMinimumReserve": 100,
+    "reasons": [
+      "CRAFTING",
+      "PVM"
+    ],
+    "warningMessage": "Keep reserve for Rings of recoil / Suffering charges & Games necklaces.",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 1631,
+    "itemName": "Uncut dragonstone",
+    "severity": "HIGH",
+    "defaultMinimumReserve": 25,
+    "reasons": [
+      "CRAFTING",
+      "CONSTRUCTION",
+      "PVM"
+    ],
+    "warningMessage": "Keep for Amulets of glory, POH Jewellery Box, and Ring of wealth.",
+    "uniqueOrHardToReplace": false
+  },
+  {
+    "itemId": 21820,
+    "itemName": "Revenant ether",
+    "severity": "HIGH",
+    "defaultMinimumReserve": 2000,
+    "reasons": [
+      "PVM"
+    ],
+    "warningMessage": "Essential to keep Bracelet of ethereum & Wilderness weapons charged.",
+    "uniqueOrHardToReplace": false
+  }
+]

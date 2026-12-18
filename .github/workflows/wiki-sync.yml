@@ -1,0 +1,61 @@
+name: Wiki Auto Sync
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  wiki-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Set up JDK 17 (Java 11 target)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+          cache: 'gradle'
+
+      - name: Collect OSRS Wiki revisions & item mapping updates
+        run: |
+          python3 tools/wiki-sync/wiki_sync.py \
+            --catalog-dir src/main/resources/catalog \
+            --report build/wiki-sync-report.md \
+            --apply \
+            --sync-items
+
+      - name: Validate updated declarative catalog
+        run: python3 tools/wiki-sync/validate_catalog.py src/main/resources/catalog
+
+      - name: Run full Gradle test suite
+        run: ./gradlew test --no-daemon
+
+      - name: Upload sync report artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: wiki-sync-report
+          path: build/wiki-sync-report.md
+
+      - name: Open Pull Request for human review when changes detected
+        uses: peter-evans/create-pull-request@v7
+        with:
+          commit-message: 'chore(catalog): sync verified OSRS Wiki revisions'
+          title: 'Automated OSRS Wiki Catalog Synchronization'
+          body-path: build/wiki-sync-report.md
+          branch: automated/wiki-sync
+          delete-branch: true
+          labels: |
+            catalog-sync
+            needs-review

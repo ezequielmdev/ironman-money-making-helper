@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ezequielmdev/ironman-money-making-helper/schemas/items.schema.json",
+  "title": "Verified OSRS Items Catalog",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["itemId", "name", "storeValue", "highAlch", "lowAlch"],
+    "properties": {
+      "itemId": { "type": "integer", "minimum": 1 },
+      "name": { "type": "string", "minLength": 1 },
+      "storeValue": { "type": "integer", "minimum": 0 },
+      "highAlch": { "type": "integer", "minimum": 0 },
+      "lowAlch": { "type": "integer", "minimum": 0 },
+      "alchable": { "type": "boolean" }
+    }
+  }
+}
