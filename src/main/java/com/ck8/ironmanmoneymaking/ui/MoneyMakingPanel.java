@@ -97,7 +97,7 @@ import net.runelite.client.util.LinkBrowser;
 public class MoneyMakingPanel extends PluginPanel
 {
 	public static final String GITHUB_URL = "https://github.com/ezequielmdev/ironman-money-making-helper";
-	public static final String DISCORD_URL = "https://discord.gg/Y7AAmYTDJY";
+	public static final String DISCORD_URL = "https://discord.gg/Z5dx6bB9KA";
 	public static final String PLUGIN_VERSION = "v1.0.0";
 
 	private static final Color COLOR_ABOUT_HERO_BG = new Color(36, 52, 64);
