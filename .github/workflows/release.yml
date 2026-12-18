@@ -24,7 +24,9 @@ jobs:
         run: python3 tools/wiki-sync/validate_catalog.py src/main/resources/catalog
 
       - name: Build & test release artifacts
-        run: ./gradlew clean build test --no-daemon
+        run: |
+          chmod +x gradlew
+          ./gradlew clean build test --no-daemon
 
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2

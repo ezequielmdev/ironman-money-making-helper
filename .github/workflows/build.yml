@@ -25,7 +25,9 @@ jobs:
         run: python3 tools/wiki-sync/validate_catalog.py src/main/resources/catalog
 
       - name: Compile Java 11 bytecode & execute JUnit suite
-        run: ./gradlew build test --no-daemon
+        run: |
+          chmod +x gradlew
+          ./gradlew build test --no-daemon
 
       - name: Upload test report on failure
         if: failure()

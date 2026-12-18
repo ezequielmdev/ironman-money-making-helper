@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+gradlew text eol=lf
+src/main/resources/catalog/*.json text eol=lf
+*.png binary
+*.jar binary

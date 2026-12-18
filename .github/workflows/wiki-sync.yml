@@ -40,7 +40,9 @@ jobs:
         run: python3 tools/wiki-sync/validate_catalog.py src/main/resources/catalog
 
       - name: Run full Gradle test suite
-        run: ./gradlew test --no-daemon
+        run: |
+          chmod +x gradlew
+          ./gradlew test --no-daemon
 
       - name: Upload sync report artifact
         uses: actions/upload-artifact@v4
