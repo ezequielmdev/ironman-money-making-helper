@@ -72,7 +72,7 @@ Developed by **CK8**.
 ### 8. Unlocks (`Money Making Unlocks`)
 - Shows high-yield methods that are **Almost Unlocked** or **Locked**, highlighting the exact missing skill levels, quests, Achievement Diaries, or starting capital needed to unlock them.
 
-### 9. Updates & About (`Wiki Update Center` & `Sobre`)
+### 9. Updates & About (`Wiki Update Center` & `About`)
 - View the bundled OSRS Wiki catalog version, revision, and monitored Wiki sources (100% offline-first; optional remote version check is off by default in plugin settings).
 - Access quick links to **Discord Support**, **GitHub**, and **Plugin Settings**.
 
@@ -80,7 +80,7 @@ Developed by **CK8**.
 
 ## Multi-language support
 
-Click any of the **7 country flags** in the plugin header (**English**, **Español**, **Português BR**, **Deutsch**, **Français**, **Nederlands**, **日本語**) to switch the entire interface, method descriptions, checklists, shop rules, and warnings on the fly — while keeping all official OSRS item, city, location, quest, skill, NPC, and spell names in English so nothing ever gets confusing in-game.
+Click any of the **7 country flags** in the plugin header (**English**, **Spanish**, **Brazilian Portuguese**, **German**, **French**, **Dutch**, and **Japanese**) to switch the entire interface, method descriptions, checklists, shop rules, and warnings on the fly — while keeping all official OSRS item, city, location, quest, skill, NPC, and spell names in English so nothing ever gets confusing in-game.
 
 ---
 
