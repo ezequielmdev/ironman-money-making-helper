@@ -15,18 +15,24 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Switch to existing sync branch if open (prevents force-push spam)
+        run: |
+          if git ls-remote --exit-code --heads origin automated/wiki-sync >/dev/null 2>&1; then
+            echo "Existing automated/wiki-sync branch found; checking it out for incremental diff."
+            git fetch origin automated/wiki-sync
+            git checkout -B automated/wiki-sync origin/automated/wiki-sync
+          else
+            echo "No existing automated/wiki-sync branch; branching cleanly from main."
+            git checkout -b automated/wiki-sync
+          fi
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-
-      - name: Set up JDK 17 (Java 11 target)
-        uses: actions/setup-java@v4
-        with:
-          distribution: 'temurin'
-          java-version: '17'
-          cache: 'gradle'
 
       - name: Collect OSRS Wiki revisions & item mapping updates
         run: |
@@ -36,10 +42,30 @@ jobs:
             --apply \
             --sync-items
 
+      - name: Check whether catalog actually changed
+        id: diff
+        run: |
+          if [ -n "$(git status --porcelain src/main/resources/catalog)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No new Wiki catalog changes detected; skipping push and PR update."
+          fi
+
       - name: Validate updated declarative catalog
+        if: steps.diff.outputs.changed == 'true'
         run: python3 tools/wiki-sync/validate_catalog.py src/main/resources/catalog
 
+      - name: Set up JDK 17 (Java 11 target)
+        if: steps.diff.outputs.changed == 'true'
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+          cache: 'gradle'
+
       - name: Run full Gradle test suite
+        if: steps.diff.outputs.changed == 'true'
         run: |
           chmod +x gradlew
           ./gradlew test --no-daemon
@@ -50,14 +76,24 @@ jobs:
           name: wiki-sync-report
           path: build/wiki-sync-report.md
 
-      - name: Open Pull Request for human review when changes detected
-        uses: peter-evans/create-pull-request@v7
-        with:
-          commit-message: 'chore(catalog): sync verified OSRS Wiki revisions'
-          title: 'Automated OSRS Wiki Catalog Synchronization'
-          body-path: build/wiki-sync-report.md
-          branch: automated/wiki-sync
-          delete-branch: true
-          labels: |
-            catalog-sync
-            needs-review
+      - name: Commit, fast-forward push (no force-push), and open PR if needed
+        if: steps.diff.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/main/resources/catalog
+          git commit -m "chore(catalog): sync verified OSRS Wiki revisions"
+          git push origin automated/wiki-sync
+
+          EXISTING_PR=$(gh pr list --head automated/wiki-sync --state open --json number --jq '.[0].number // empty')
+          if [ -z "$EXISTING_PR" ]; then
+            gh pr create \
+              --base main \
+              --head automated/wiki-sync \
+              --title "Automated OSRS Wiki Catalog Synchronization" \
+              --body-file build/wiki-sync-report.md
+          else
+            echo "Updated open PR #$EXISTING_PR with fast-forward commit (no force-push)."
+          fi
