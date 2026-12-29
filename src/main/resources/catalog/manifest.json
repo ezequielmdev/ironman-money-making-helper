@@ -1,7 +1,7 @@
 {
   "catalogVersion": "2026.12.29",
   "schemaVersion": "1.0.0",
-  "generatedAtUtc": "2026-12-29T01:25:14Z",
+  "generatedAtUtc": "2026-12-29T14:23:30Z",
   "primaryWikiRevisionId": 15438546,
   "totalMethods": 48,
   "totalItems": 91,
@@ -10,7 +10,7 @@
   "totalSailingMethods": 12,
   "totalWildernessMethods": 10,
   "newMethodsCount": 0,
-  "updatedMethodsCount": 4,
+  "updatedMethodsCount": 2,
   "removedMethodsCount": 0,
   "fileSha256": {
     "methods.json": "9caa09c0d52f9a1ec1fca544a1c512893501d271994d5d1551213bcc1aea1532",
@@ -21,7 +21,7 @@
     "revenants.json": "5d2a577bf0f6371191a6b06f74ad71f700e531ef70961fe7f564007b23d95f47",
     "sailing.json": "6fbe7cb351e0b837bda2871039fad1c25a337ecdf1ca7560a5c5abf66fff45c2",
     "wilderness.json": "d6e990099bbd1cab8dd6f22ed1bf7f6e8c81062739d9b221e2578d64406e0a5d",
-    "sources.json": "47c35d1a07ebcd1a6bc3f6a1d5e0744e3fbcd4b9ec11eeebdd838c5e96118810",
+    "sources.json": "ca86019452061e41907be02bab1a1b3e5f3d7913605779eedce3c99833c40f01",
     "protected-items.json": "003352a118c9eb1ffa589f9e29052b4e3e7ebc00076f2b49de0c2932655f0578"
   },
   "license": "OSRS Wiki derived data under CC BY-SA 4.0; plugin code under BSD 2-Clause",
