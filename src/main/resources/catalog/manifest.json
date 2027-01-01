@@ -1,8 +1,8 @@
 {
   "catalogVersion": "2027.01.01",
   "schemaVersion": "1.0.0",
-  "generatedAtUtc": "2027-01-01T14:20:27Z",
-  "primaryWikiRevisionId": 15445751,
+  "generatedAtUtc": "2027-01-01T23:07:35Z",
+  "primaryWikiRevisionId": 15445779,
   "totalMethods": 48,
   "totalItems": 91,
   "totalShops": 9,
@@ -21,7 +21,7 @@
     "revenants.json": "5d2a577bf0f6371191a6b06f74ad71f700e531ef70961fe7f564007b23d95f47",
     "sailing.json": "6fbe7cb351e0b837bda2871039fad1c25a337ecdf1ca7560a5c5abf66fff45c2",
     "wilderness.json": "d6e990099bbd1cab8dd6f22ed1bf7f6e8c81062739d9b221e2578d64406e0a5d",
-    "sources.json": "075d66beb860be80a1629afca43b7b3c61961f846f0985bb106b4b359b4303ac",
+    "sources.json": "2e6775a3b9399bea5ffac926d4df59f0c90ef336511bd7bce7633a26ff336456",
     "protected-items.json": "003352a118c9eb1ffa589f9e29052b4e3e7ebc00076f2b49de0c2932655f0578"
   },
   "license": "OSRS Wiki derived data under CC BY-SA 4.0; plugin code under BSD 2-Clause",
